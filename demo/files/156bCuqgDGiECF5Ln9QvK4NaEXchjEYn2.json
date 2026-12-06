@@ -1,0 +1,151 @@
+{
+  "id": "tpl_untitled_template_74",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Lake Bled, Slovenia",
+    "tags": [
+      "travel",
+      "story"
+    ],
+    "premium": false,
+    "category": "Travel"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "x": 0,
+      "y": 960,
+      "w": 1080,
+      "h": 960,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1EkpW8aa6qran4v8mpunWEZpzjakRKlrt"
+    },
+    {
+      "id": "frame_frame_stamp_filled_portrait_copy",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_portrait.png",
+      "x": 366,
+      "y": 198,
+      "w": 347,
+      "h": 463,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_portrait_png_copy",
+          "type": "image",
+          "name": "Frame_stamp_filled_portrait.png",
+          "asset": "drive:1KZEwyTtuyyFWiCVb9iDtDkDLhbm3riV2",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 347.0295693323886,
+          "h": 462.70609244318393,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_portrait_slot0_copy",
+          "type": "image_slot",
+          "slotIndex": 0,
+          "x": 0,
+          "y": 0,
+          "w": 347.0295693323886,
+          "h": 462.70609244318393,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1KZEwyTtuyyFWiCVb9iDtDkDLhbm3riV2",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1EkpW8aa6qran4v8mpunWEZpzjakRKlrt",
+          "sampleTransform": {
+            "scale": 1.37,
+            "offsetX": 0,
+            "offsetY": 0,
+            "rotation": 0
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "Lake Bled, Slovenia",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "ReenieBeanie",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 60,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      },
+      "x": 240,
+      "y": 643,
+      "w": 600,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-01T13:24:38.225Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

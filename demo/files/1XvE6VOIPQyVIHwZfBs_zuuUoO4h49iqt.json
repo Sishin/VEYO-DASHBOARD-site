@@ -1,0 +1,81 @@
+{
+  "id": "tpl_untitled_template_47",
+  "schemaVersion": 1,
+  "status": "archived",
+  "meta": {
+    "name": "Untitled template",
+    "tags": [],
+    "premium": false,
+    "category": ""
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1SjtVKott7SBW8uPMoaaE7JUgm_UhK4Gb",
+      "sampleTransform": {
+        "scale": 1.47,
+        "offsetX": 0.002301369697396973,
+        "offsetY": -0.23500000000000001,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "sticker_stamp_thin_portrait_white",
+      "type": "image",
+      "name": "sticker_stamp_thin_portrait_white.png",
+      "asset": "drive:1e02VxGacPrZf1DounUSq8mJKzV6dBwDQ",
+      "fit": "contain",
+      "x": 284,
+      "y": 618,
+      "w": 513,
+      "h": 685,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-10-21T10:26:12.076Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

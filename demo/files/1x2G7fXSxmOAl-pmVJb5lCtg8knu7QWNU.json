@@ -1,0 +1,162 @@
+{
+  "id": "tpl_untitled_template_79",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Sky Blue Stories",
+    "tags": [
+      "story",
+      "minimal"
+    ],
+    "premium": false,
+    "category": "Lifestyle"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "shape",
+      "type": "shape",
+      "shape": "rect",
+      "fill": "#E5FBFF",
+      "strokeWidth": 0,
+      "cornerRadius": 0,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 240,
+      "y": 0,
+      "w": 600,
+      "h": 450,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "cornerRadius": [
+        0,
+        0,
+        100,
+        100
+      ],
+      "sampleAsset": "drive:1SwNkTGwfUvdMDFVwMk07S1_vAQIo6cFM",
+      "sampleTransform": {
+        "scale": 1.23,
+        "offsetX": -0.0065439672801636565,
+        "offsetY": 0.05235173824130887,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 240,
+      "y": 490,
+      "w": 600,
+      "h": 450,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "cornerRadius": 100,
+      "sampleAsset": "drive:10U5jZJMki4qE2ruaVIu1tTyE6Sjcnx9U"
+    },
+    {
+      "id": "image_slot_copy_2",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 240,
+      "y": 980,
+      "w": 600,
+      "h": 450,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "cornerRadius": 100,
+      "sampleAsset": "drive:1gfQtKxGpwFXc1EwlumvwcNHTTY0EPWhu",
+      "sampleTransform": {
+        "scale": 1.23,
+        "offsetX": -0.115,
+        "offsetY": -0.09597818677573286,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy_3",
+      "type": "image_slot",
+      "slotIndex": 3,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 240,
+      "y": 1470,
+      "w": 600,
+      "h": 450,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "cornerRadius": [
+        100,
+        100,
+        0,
+        0
+      ],
+      "sampleAsset": "drive:1BhYSYSJAW3Dd9zRqX-xU7HLlsAwtU2FZ"
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-01T13:22:36.242Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

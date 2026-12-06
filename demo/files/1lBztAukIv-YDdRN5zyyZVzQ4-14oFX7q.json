@@ -1,0 +1,706 @@
+{
+  "id": "tpl_untitled_template_90",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "December feels",
+    "tags": [
+      "december",
+      "post",
+      "portrait",
+      "lifestyle"
+    ],
+    "premium": false,
+    "category": "Lifestyle"
+  },
+  "canvas": {
+    "frameCount": 5,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1_fcGw1EJ1sQHf5vlkKMT48Ag6Egsilp2"
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 540,
+      "y": 0,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1aNM5PUSkxOSGl0u2GaWpNghilXTS85Bj",
+      "sampleTransform": {
+        "scale": 1.255457439754129,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy_2",
+      "type": "image_slot",
+      "slotIndex": 4,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 540,
+      "y": 675,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1xPpnaS-TNZgMsjwCyMv5uMnm5oDGlN6s"
+    },
+    {
+      "id": "image_slot_copy_3",
+      "type": "image_slot",
+      "slotIndex": 3,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 675,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1l5Qnmj2ItbmQ0jHx8y8G3HNLNQHnGiZw",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": -0.10399999999999998,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_2",
+      "type": "image_slot",
+      "slotIndex": 5,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1080,
+      "y": 0,
+      "w": 1080,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1gCQzHiHCr5GdFF5sKMrzS5KdCO9rvKQl",
+      "sampleTransform": {
+        "scale": 1.23,
+        "offsetX": -0.006214606723825177,
+        "offsetY": -0.15600000000000003,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_2_copy",
+      "type": "image_slot",
+      "slotIndex": 6,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1080,
+      "y": 675,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1KvkAczKtx9X1fRoKRVAHIPAzNzOoLZe5",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": -0.003993908738616988,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_2_copy_2",
+      "type": "image_slot",
+      "slotIndex": 7,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1620,
+      "y": 675,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1OKPnrI2CHKDGAO3jts9nKN_k_VA9-5yw"
+    },
+    {
+      "id": "text_2",
+      "type": "text",
+      "content": "Cozy Season",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 40,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFF9B8",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1320,
+      "y": 615,
+      "w": 600,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_2_copy_3",
+      "type": "image_slot",
+      "slotIndex": 9,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2160,
+      "y": 0,
+      "w": 540,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1nMfM6xa9ZAdJhQzT-X6mB1e6TLtnAov1"
+    },
+    {
+      "id": "image_slot_2_copy_4",
+      "type": "image_slot",
+      "slotIndex": 8,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2700,
+      "y": 0,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1j2mIgZfRKT2ieAtSPL0O1ZCERYw1XYln"
+    },
+    {
+      "id": "image_slot_2_copy_5",
+      "type": "image_slot",
+      "slotIndex": 10,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2700,
+      "y": 675,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1z5EZGTb4SARmZoiP5LoUW-vQ9Rcjw8ya"
+    },
+    {
+      "id": "text_2_copy",
+      "type": "text",
+      "content": "December in Grey",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 40,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFF9B8",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2160,
+      "y": 1122,
+      "w": 540,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_2_copy_6",
+      "type": "image_slot",
+      "slotIndex": 13,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3240,
+      "y": 675,
+      "w": 1080,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1AmjVnrve7JCwOQNqUjBBBol44RvMUx7C"
+    },
+    {
+      "id": "image_slot_2_copy_7",
+      "type": "image_slot",
+      "slotIndex": 11,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3240,
+      "y": 0,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1HKPHjDvtVG7Rb2Ev3WQpR9Xlz0wQPw54"
+    },
+    {
+      "id": "image_slot_2_copy_8",
+      "type": "image_slot",
+      "slotIndex": 12,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3780,
+      "y": 0,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1UNdI87xOO4R-cAPiLW7H4Zb-i5ZtyICe"
+    },
+    {
+      "id": "image_slot_2_copy_9",
+      "type": "image_slot",
+      "slotIndex": 14,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 4320,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:113xoaDbec7m-1ECbj_BxhDEN38-17N3t",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.002485842689530155,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "text_2_copy_2",
+      "type": "text",
+      "content": "Fireside Feels",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 40,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFF9B8",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3510,
+      "y": 1122,
+      "w": 540,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "D",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "MomoTrustDisplay",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 180,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFF9B8",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 178,
+      "y": 436,
+      "w": 181,
+      "h": 175,
+      "rotation": -29.76,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "E",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "MomoTrustDisplay",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 180,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFF9B8",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 284,
+      "y": 309,
+      "w": 181,
+      "h": 175,
+      "rotation": -12.95,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_2",
+      "type": "text",
+      "content": "C",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "MomoTrustDisplay",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 180,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFF9B8",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 437,
+      "y": 277,
+      "w": 181,
+      "h": 177,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_3",
+      "type": "text",
+      "content": "M",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "MomoTrustDisplay",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 180,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFF9B8",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 707,
+      "y": 397,
+      "w": 235,
+      "h": 249,
+      "rotation": 13.85,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_4",
+      "type": "text",
+      "content": "B",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "MomoTrustDisplay",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 180,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFF9B8",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 275,
+      "y": 888,
+      "w": 178,
+      "h": 175,
+      "rotation": 25.76,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_5",
+      "type": "text",
+      "content": "E",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "MomoTrustDisplay",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 180,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFF9B8",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 440,
+      "y": 941,
+      "w": 200,
+      "h": 149,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_6",
+      "type": "text",
+      "content": "R",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "MomoTrustDisplay",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 180,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFF9B8",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 635,
+      "y": 880,
+      "w": 185,
+      "h": 175,
+      "rotation": -28.24,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_7",
+      "type": "text",
+      "content": "E",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "MomoTrustDisplay",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 180,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFF9B8",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 590,
+      "y": 308,
+      "w": 181,
+      "h": 175,
+      "rotation": 17.94,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy_4",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 270,
+      "y": 405,
+      "w": 540,
+      "h": 540,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "cornerRadius": 270,
+      "sampleAsset": "drive:1tPINBUbbXnASARKtPcjU6lnRaSiaxZi_",
+      "sampleTransform": {
+        "scale": 1.63,
+        "offsetX": -0.01967726479089383,
+        "offsetY": 0.011747167618597345,
+        "rotation": 0
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-04T17:01:23.167Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

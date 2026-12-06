@@ -1,0 +1,525 @@
+{
+  "id": "tpl_untitled_template_68",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "A little something for this diwali",
+    "tags": [
+      "festive",
+      "diwali",
+      "post",
+      "portrait"
+    ],
+    "premium": false,
+    "category": "Diwali"
+  },
+  "canvas": {
+    "frameCount": 5,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "shape",
+      "type": "shape",
+      "shape": "rect",
+      "fill": "#661400",
+      "strokeWidth": 0,
+      "cornerRadius": 0,
+      "x": 0,
+      "y": 0,
+      "w": 5400,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "generic_leaf",
+      "type": "image",
+      "name": "generic_leaf.png",
+      "asset": "drive:1QIw0w7x1MQHcsaELrTU5kYggBvEurZHz",
+      "fit": "contain",
+      "x": 782,
+      "y": 913,
+      "w": 261,
+      "h": 149,
+      "rotation": -14.9,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "travel_stamp_coconut_tree",
+      "type": "image",
+      "name": "travel_stamp_coconut_tree.png",
+      "asset": "drive:1kXK0GGMrRxZxLCeqZQLYFwHW6S2usPnn",
+      "fit": "contain",
+      "x": 9,
+      "y": 870,
+      "w": 320,
+      "h": 183,
+      "rotation": -12.21,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_sony_post_envelope",
+      "type": "group",
+      "name": "Frame · Frame_sony_post_envelope.png",
+      "x": 170,
+      "y": 270,
+      "w": 741,
+      "h": 810,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_sony_post_envelope_slot0",
+          "type": "image_slot",
+          "slotIndex": 0,
+          "x": 81.57912371182822,
+          "y": 97.64773898840048,
+          "w": 543.2428010810379,
+          "h": 472.1700796654301,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1HpJffZRI1e9FxKPux7W8XoukCBewJHJT",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.1501706484641638,
+            "y": -0.2068062827225131,
+            "w": 1.3640500568828213,
+            "h": 1.716500327225131
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1OPkrbsIxFovmJf-QWEul1s6l9WrpwOQG",
+          "sampleTransform": {
+            "scale": 1,
+            "offsetX": 0.03726137343884792,
+            "offsetY": 0,
+            "rotation": 0
+          }
+        },
+        {
+          "id": "frame_frame_sony_post_envelope_png",
+          "type": "image",
+          "name": "Frame_sony_post_envelope.png",
+          "asset": "drive:1HpJffZRI1e9FxKPux7W8XoukCBewJHJT",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 741.010373715773,
+          "h": 810.480096251627,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "For this ",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 35,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 406,
+      "y": 861,
+      "w": 259,
+      "h": 93,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "Diwali",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#661400",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 406,
+      "y": 907,
+      "w": 259,
+      "h": 93,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_2",
+      "type": "text",
+      "content": "A little something",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 35,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#F5E4D4",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 0,
+      "y": 89,
+      "w": 1071,
+      "h": 93,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "diwali_string_lights",
+      "type": "lottie",
+      "name": "diwali_string_lights.json",
+      "asset": "drive:1sQyqgK2vslU6puU3IlLfPNEkzF91yeA9",
+      "loop": true,
+      "x": -38,
+      "y": 12,
+      "w": 286,
+      "h": 155,
+      "rotation": -34.33,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "minimal_sparkle_pop",
+      "type": "lottie",
+      "name": "minimal_sparkle_pop.json",
+      "asset": "drive:1I3mMeTKhonJGiso4ukFI91xumtp1cqO3",
+      "loop": true,
+      "x": 356,
+      "y": 938,
+      "w": 360,
+      "h": 206,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_3",
+      "type": "text",
+      "content": "A little tradition on every plate.",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 35,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#F5E4D4",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1433,
+      "y": 1138,
+      "w": 374,
+      "h": 93,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_4",
+      "type": "text",
+      "content": "A little food, a lot of lights, and all the people who make Diwali special ❤️",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 35,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#F5E4D4",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2306,
+      "y": 1144,
+      "w": 1869,
+      "h": 93,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1320,
+      "y": 182,
+      "w": 600,
+      "h": 868,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1p2-2NYkSJ6NdzTZDQOtf4_dzpniZ-S9B"
+    },
+    {
+      "id": "diwali_lantern_swing",
+      "type": "lottie",
+      "name": "diwali_lantern_swing.json",
+      "asset": "drive:1ZOri04-Xz36iUjjPwdc4itkj0PZ3ikGI",
+      "loop": true,
+      "x": 1169,
+      "y": 174,
+      "w": 312,
+      "h": 150,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 3,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2941,
+      "y": 182,
+      "w": 600,
+      "h": 868,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1k0M4LpE6l1ThG3j3cPPfMPJ9b2OPN9IH"
+    },
+    {
+      "id": "diwali_fireworks_burst",
+      "type": "lottie",
+      "name": "diwali_fireworks_burst.json",
+      "asset": "drive:1dB1bl9uQceK8MTPiMsTwzfkbKiEwX306",
+      "loop": true,
+      "x": 2160,
+      "y": -2,
+      "w": 299,
+      "h": 182,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy_2",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2301,
+      "y": 182,
+      "w": 600,
+      "h": 868,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1gS1YVL7u4MP_mQZNemmPdvjlHgxXUk9e"
+    },
+    {
+      "id": "image_slot_copy_3",
+      "type": "image_slot",
+      "slotIndex": 4,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3581,
+      "y": 182,
+      "w": 600,
+      "h": 868,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:18QVJZi-76yosRnVBpCeLv9qPjXHVXtBe"
+    },
+    {
+      "id": "image_slot_copy_4",
+      "type": "image_slot",
+      "slotIndex": 5,
+      "allowUserTransform": true,
+      "allowVideo": true,
+      "x": 4360,
+      "y": 40,
+      "w": 1000,
+      "h": 1270,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1NZUH00X3lJMLo6j4iOzVORD5i-WcI2lq"
+    },
+    {
+      "id": "diwali_toran_sway",
+      "type": "lottie",
+      "name": "diwali_toran_sway.json",
+      "asset": "drive:1sV5_hJ5HBL0xp5rjoH7ssgTZ-R28mKXq",
+      "loop": true,
+      "x": 5133,
+      "y": 21,
+      "w": 292,
+      "h": 192,
+      "rotation": 28.13,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "minimal_firework_double",
+      "type": "lottie",
+      "name": "minimal_firework_double.json",
+      "asset": "drive:1_d3MRk_Wa3FnFucMYZW7dUBybrl8VDII",
+      "loop": true,
+      "x": 3241,
+      "y": 0,
+      "w": 299,
+      "h": 182,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-01T13:16:11.908Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

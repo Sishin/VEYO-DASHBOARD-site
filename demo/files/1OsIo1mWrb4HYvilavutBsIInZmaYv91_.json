@@ -1,0 +1,381 @@
+{
+  "id": "tpl_christmas_tree_collage",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Christmas tree magic",
+    "tags": [
+      "christmas",
+      "story",
+      "festive"
+    ],
+    "premium": false,
+    "category": "Christmas"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "shape",
+      "type": "shape",
+      "shape": "rect",
+      "fill": "#04532A",
+      "strokeWidth": 0,
+      "cornerRadius": 0,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy_8",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 138,
+      "y": -40,
+      "w": 780,
+      "h": 295,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#FFFFFF",
+      "strokeWidth": 40,
+      "sampleAsset": "drive:1TU7iq5vAyp1qDBCpvzIBhIW_ynu21yC_",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.7453467817406674,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy_6",
+      "type": "image_slot",
+      "slotIndex": 3,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 809,
+      "y": 532,
+      "w": 531,
+      "h": 604,
+      "rotation": -29.06,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#FFFFFF",
+      "strokeWidth": 40,
+      "sampleAsset": "drive:1YfO8QqIrOU0q4jK7qjp8jzSLRNln8IRs"
+    },
+    {
+      "id": "image_slot_copy_5",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 603,
+      "y": -26,
+      "w": 707,
+      "h": 604,
+      "rotation": -33.83,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#FFFFFF",
+      "strokeWidth": 40,
+      "sampleAsset": "drive:1T_5-ZlzTnrH39nekSFfCjr7vI2Xkf4q2",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": -0.27302644943728926,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy_2",
+      "type": "image_slot",
+      "slotIndex": 6,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": -185,
+      "y": 1044,
+      "w": 328,
+      "h": 604,
+      "rotation": 22.15,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#FFFFFF",
+      "strokeWidth": 40,
+      "sampleAsset": "drive:1j7r3gi1WzKnAdokn1DZ1I31ZuvEYFQe9"
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 4,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": -239,
+      "y": 556,
+      "w": 461,
+      "h": 604,
+      "rotation": 30.83,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#FFFFFF",
+      "strokeWidth": 40,
+      "sampleAsset": "drive:1yvQ_78MR710Tx2-iy_DfItSvbjJmbEme",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": -0.07243377483443708,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": -236,
+      "y": -4,
+      "w": 661,
+      "h": 604,
+      "rotation": 34.17,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#FFFFFF",
+      "strokeWidth": 40,
+      "sampleAsset": "drive:18g58mNHPAsgrORVRQIA9Rl8CekevL0Bt",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": -0.18201763295819282,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy_3",
+      "type": "image_slot",
+      "slotIndex": 7,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": -145,
+      "y": 1471,
+      "w": 565,
+      "h": 537,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#FFFFFF",
+      "strokeWidth": 40,
+      "sampleAsset": "drive:1w5ktMQS60nmwRg540U5uxw8Oz0vjSVsd"
+    },
+    {
+      "id": "image_slot_copy_7",
+      "type": "image_slot",
+      "slotIndex": 5,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 904,
+      "y": 1027,
+      "w": 481,
+      "h": 514,
+      "rotation": -21.47,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#FFFFFF",
+      "strokeWidth": 40,
+      "sampleAsset": "drive:1ubTR2xWbSaA3owfUhkkNRaYCsjOvyl1E"
+    },
+    {
+      "id": "image_slot_copy_4",
+      "type": "image_slot",
+      "slotIndex": 8,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 660,
+      "y": 1471,
+      "w": 569,
+      "h": 537,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#FFFFFF",
+      "strokeWidth": 40,
+      "sampleAsset": "drive:1ZxoW_4iAuZKM6cknlZa4ev_EhO3s85Lf"
+    },
+    {
+      "id": "image_slot_copy_9",
+      "type": "image_slot",
+      "slotIndex": 9,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 275,
+      "y": 1660,
+      "w": 565,
+      "h": 343,
+      "rotation": -8.17,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#FFFFFF",
+      "strokeWidth": 40,
+      "sampleAsset": "drive:1WnTjY8yUKFhTCbte2s-BnM_LIaJf-2WC",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": -0.1717075962725141,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "The magic of",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "AlfaSlabOne",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 229,
+      "y": 887,
+      "w": 600,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "Christmas",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "GloriaHallelujah",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 100,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 228,
+      "y": 1001,
+      "w": 600,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "christmas_happy_star",
+      "type": "image",
+      "name": "christmas_happy_star.png",
+      "asset": "drive:1b3dpmRchVepqoJEmcxNiMDf2WT4FHGPN",
+      "fit": "contain",
+      "x": 332,
+      "y": 108,
+      "w": 391,
+      "h": 224,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-03T05:34:46.784Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

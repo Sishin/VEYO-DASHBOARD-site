@@ -1,0 +1,192 @@
+{
+  "id": "tpl_untitled_template_86",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Winter is here",
+    "tags": [
+      "festive",
+      "christmas",
+      "story"
+    ],
+    "premium": false,
+    "category": "Christmas"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1lvcdr7_Ts6K9NjW7bd7BddggxIe8KM4C",
+      "prefilled": true
+    },
+    {
+      "id": "image_slot_2",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 170,
+      "y": 456,
+      "w": 741,
+      "h": 1009,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1bXnbaYxatTCiZOODvWoYdcXJw19QytHs"
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "Winter",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "ReenieBeanie",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 250,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EAE1DA",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 241,
+      "y": 1310,
+      "w": 600,
+      "h": 175,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "is here!",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "ReenieBeanie",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 100,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EAE1DA",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 240,
+      "y": 1445,
+      "w": 600,
+      "h": 132,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_2",
+      "type": "text",
+      "content": "24 December, 2026",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EAE1DA",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 240,
+      "y": 385,
+      "w": 600,
+      "h": 71,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "snowfall_realistic",
+      "type": "lottie",
+      "name": "snowfall_realistic.json",
+      "asset": "drive:11YDonZRut4mMgoFliMRsMOTFoZ-PJ6vB",
+      "loop": true,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 808,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-03T08:50:34.900Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

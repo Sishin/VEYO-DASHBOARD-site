@@ -1,0 +1,766 @@
+{
+  "id": "tpl_untitled_template_69",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Diwali dairies",
+    "tags": [
+      "diwali",
+      "festive",
+      "post",
+      "portrait"
+    ],
+    "premium": false,
+    "category": "Diwali"
+  },
+  "canvas": {
+    "frameCount": 6,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "shape",
+      "type": "shape",
+      "shape": "rect",
+      "fill": "#472D00",
+      "strokeWidth": 0,
+      "cornerRadius": 0,
+      "x": 0,
+      "y": 0,
+      "w": 6480,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "दिवाली Dairies",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Dekko",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 100,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFE1AD",
+        "align": "left",
+        "verticalAlign": "bottom",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 159,
+      "y": 200,
+      "w": 763,
+      "h": 166,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 159,
+      "y": 366,
+      "w": 763,
+      "h": 312,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1-HVaBr_v9ba43cpqF6b-RRd2xbteSHMt",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.08224677133481915,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 159,
+      "y": 718,
+      "w": 763,
+      "h": 312,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1flp0GoxhM54ECMofqRzGwXQRfiLcBpLA",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.12337015700222874,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "Making memories this festive season",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Dekko",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 40,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFE1AD",
+        "align": "right",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 159,
+      "y": 1030,
+      "w": 763,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "minimal_firework_ring",
+      "type": "lottie",
+      "name": "minimal_firework_ring.json",
+      "asset": "drive:1KA8I80qEldCNf7MqnB6xfSfs_YClmGmy",
+      "loop": true,
+      "x": 585,
+      "y": 150,
+      "w": 199,
+      "h": 103,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "diwali_rangoli_spin",
+      "type": "lottie",
+      "name": "diwali_rangoli_spin.json",
+      "asset": "drive:1VoNs3Psh_-d9LccmeNYIAt6N5CVbSXcB",
+      "loop": true,
+      "x": 44,
+      "y": 973,
+      "w": 230,
+      "h": 114,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "diwali_line_diya",
+      "type": "image",
+      "name": "diwali_line_diya.png",
+      "asset": "drive:1HRbJ_hp1Gf7TWDERUQjbZhcFAodvFdGn",
+      "fit": "contain",
+      "x": 887,
+      "y": 1222,
+      "w": 151,
+      "h": 86,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy_2",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1080,
+      "y": 0,
+      "w": 1080,
+      "h": 338,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:13pgfrkUcQ5NriKJ4udqFPoDw6RijlzFF",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.06643008453966154,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy_3",
+      "type": "image_slot",
+      "slotIndex": 3,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1080,
+      "y": 338,
+      "w": 1080,
+      "h": 338,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1LqAWmU8rlYDfZLnaNAmrtUwssjSIB6Ok",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": -0.3701104710066863,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy_4",
+      "type": "image_slot",
+      "slotIndex": 4,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1080,
+      "y": 675,
+      "w": 1080,
+      "h": 338,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1XM0iSPEzEyqN0Yhy84Fxlwa5noLeXulE"
+    },
+    {
+      "id": "image_slot_copy_5",
+      "type": "image_slot",
+      "slotIndex": 5,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1080,
+      "y": 1013,
+      "w": 1080,
+      "h": 338,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1Oc5EaGbBurJA6Wf6fq8i_mF56M-nwdcF",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": -0.05694007246256728,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy_6",
+      "type": "image_slot",
+      "slotIndex": 7,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2160,
+      "y": 675,
+      "w": 1080,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:18YVVhLOEq3g9_WWo3FKulh7Qp6bLnHo9"
+    },
+    {
+      "id": "diwali_peacock_feather",
+      "type": "lottie",
+      "name": "diwali_peacock_feather.json",
+      "asset": "drive:1TDCK20n988f3GxFfqNNualg2Aht-Y6J4",
+      "loop": true,
+      "x": 2406,
+      "y": 453,
+      "w": 227,
+      "h": 120,
+      "rotation": -13.9,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_standard_gold_border",
+      "type": "group",
+      "name": "Frame · Frame_standard_gold_border.png",
+      "x": 2511,
+      "y": 86,
+      "w": 379,
+      "h": 505,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_standard_gold_border_slot0",
+          "type": "image_slot",
+          "slotIndex": 6,
+          "x": 37.00462269500449,
+          "y": 37.0046226950045,
+          "w": 305.1135871267351,
+          "h": 430.789664204109,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:16XQ12sR87cO5Pk0BjkvdBwakutjvvnnK",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.12128146453089246,
+            "y": -0.08589951377633713,
+            "w": 1.242562929061785,
+            "h": 1.1734197730956242
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1GZIJKMIXgw1lIotA0vWgCBHwbhy8dCWm",
+          "sampleTransform": {
+            "scale": 1.67,
+            "offsetX": 0.03762297083613623,
+            "offsetY": -0.2220588635250071,
+            "rotation": 0
+          }
+        },
+        {
+          "id": "frame_frame_standard_gold_border_png",
+          "type": "image",
+          "name": "Frame_standard_gold_border.png",
+          "asset": "drive:16XQ12sR87cO5Pk0BjkvdBwakutjvvnnK",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 379.12283251674415,
+          "h": 505.4971100223256,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "diwali_pill_glow_mode",
+      "type": "image",
+      "name": "diwali_pill_glow_mode.png",
+      "asset": "drive:1b-FiejI3tr4NBuMWg8LzWPKw3KCMrTCD",
+      "fit": "contain",
+      "x": 2540,
+      "y": 584,
+      "w": 320,
+      "h": 183,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "diwali_lantern_swing",
+      "type": "lottie",
+      "name": "diwali_lantern_swing.json",
+      "asset": "drive:1ZOri04-Xz36iUjjPwdc4itkj0PZ3ikGI",
+      "loop": true,
+      "x": 3393,
+      "y": 664,
+      "w": 239,
+      "h": 109,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy_7",
+      "type": "image_slot",
+      "slotIndex": 8,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3240,
+      "y": 1,
+      "w": 1620,
+      "h": 677,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1dMxiQq0SUQWejHtsY8N_eyNqGAZJ_Z_s"
+    },
+    {
+      "id": "image_slot_copy_8",
+      "type": "image_slot",
+      "slotIndex": 9,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3780,
+      "y": 678,
+      "w": 1620,
+      "h": 673,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1FArEbK-7GNHqw1g114ji4I0j9i-348NG"
+    },
+    {
+      "id": "text_copy_2",
+      "type": "text",
+      "content": "Little\nlights",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Dekko",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 40,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFE1AD",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3359,
+      "y": 967,
+      "w": 307,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_3",
+      "type": "text",
+      "content": "sweeter\nmoments",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Dekko",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 40,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFE1AD",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 4972,
+      "y": 306,
+      "w": 307,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "diwali_lantern_swing_copy",
+      "type": "lottie",
+      "name": "diwali_lantern_swing.json",
+      "asset": "drive:1ZOri04-Xz36iUjjPwdc4itkj0PZ3ikGI",
+      "loop": true,
+      "x": 5006,
+      "y": -13,
+      "w": 239,
+      "h": 109,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy_9",
+      "type": "image_slot",
+      "slotIndex": 10,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 5532,
+      "y": 162,
+      "w": 479,
+      "h": 590,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1bxGITEksyy8Ux2gFjut2u2Vbw2jq7PNS",
+      "stroke": "#FFFFFF",
+      "strokeWidth": 8
+    },
+    {
+      "id": "image_slot_copy_11",
+      "type": "image_slot",
+      "slotIndex": 12,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 5577,
+      "y": 708,
+      "w": 479,
+      "h": 461,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1qFINDjtW1oSoi6HDz07XP1zPmf4zdZZ0",
+      "stroke": "#FFFFFF",
+      "strokeWidth": 8
+    },
+    {
+      "id": "image_slot_copy_10",
+      "type": "image_slot",
+      "slotIndex": 11,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 5869,
+      "y": 498,
+      "w": 479,
+      "h": 461,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1l1ulQAT5Fm8CjkRs8M82JkcIzZLr9LOC",
+      "stroke": "#FFFFFF",
+      "strokeWidth": 8
+    },
+    {
+      "id": "tape_masking",
+      "type": "image",
+      "name": "tape_masking.png",
+      "asset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+      "fit": "contain",
+      "x": 5720,
+      "y": 133,
+      "w": 149,
+      "h": 55,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "tape_masking_copy",
+      "type": "image",
+      "name": "tape_masking.png",
+      "asset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+      "fit": "contain",
+      "x": 5903,
+      "y": 479,
+      "w": 149,
+      "h": 55,
+      "rotation": 30.72,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "tape_masking_copy_2",
+      "type": "image",
+      "name": "tape_masking.png",
+      "asset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+      "fit": "contain",
+      "x": 5536,
+      "y": 691,
+      "w": 149,
+      "h": 55,
+      "rotation": -23.13,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "diwali_diya_trio",
+      "type": "lottie",
+      "name": "diwali_diya_trio.json",
+      "asset": "drive:13ZJ4ljiwck9r9Zt2zVkKIUw_suXGf01_",
+      "loop": true,
+      "x": 6214,
+      "y": 1213,
+      "w": 202,
+      "h": 191,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "minimal_firework_double",
+      "type": "lottie",
+      "name": "minimal_firework_double.json",
+      "asset": "drive:1_d3MRk_Wa3FnFucMYZW7dUBybrl8VDII",
+      "loop": true,
+      "x": 6056,
+      "y": 63,
+      "w": 337,
+      "h": 212,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_4",
+      "type": "text",
+      "content": "And that's another Diwali in the books",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Dekko",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 40,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFE1AD",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 6079,
+      "y": 307,
+      "w": 337,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-01T10:32:21.540Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

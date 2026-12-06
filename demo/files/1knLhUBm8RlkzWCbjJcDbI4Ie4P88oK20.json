@@ -1,0 +1,498 @@
+{
+  "id": "tpl_untitled_template_76",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Young couple, empty beach",
+    "tags": [
+      "travel",
+      "post",
+      "portrait"
+    ],
+    "premium": false,
+    "category": "Travel"
+  },
+  "canvas": {
+    "frameCount": 5,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot_3",
+      "type": "image_slot",
+      "slotIndex": 6,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1080,
+      "y": 0,
+      "w": 2160,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1xH9LARTQPk-qSooSK0IS4EgX2T5VzDRy"
+    },
+    {
+      "id": "image_slot_3_copy",
+      "type": "image_slot",
+      "slotIndex": 10,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3240,
+      "y": 0,
+      "w": 2160,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1eauEgP_mFawwW-ar-7NLyZa6yznNHmOw"
+    },
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": false,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1GoLdsYHLLDSg07FiD4amQD7BVImvOJ25"
+    },
+    {
+      "id": "frame_frame_instant_square",
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 118,
+      "y": 135,
+      "w": 844,
+      "h": 1080,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_instant_square_slot0",
+          "type": "image_slot",
+          "slotIndex": 0,
+          "x": 117.84530386740332,
+          "y": 213.31491712707182,
+          "w": 609.3646408839779,
+          "h": 548.2044198895028,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.38911564625850337,
+            "w": 1.3850491862731764,
+            "h": 1.9700680272108844
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1kXB62l2c4DwKtjOmsOGcGfLsAOkNyZpl",
+          "sampleTransform": {
+            "scale": 1.14,
+            "offsetX": 0.05863648521571989,
+            "offsetY": -0.06999999999999984,
+            "rotation": 0
+          }
+        },
+        {
+          "id": "frame_frame_instant_square_png",
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 844,
+          "h": 1080,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_2",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1160,
+      "y": 80,
+      "w": 560,
+      "h": 555,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#EDEDEB",
+      "strokeWidth": 20,
+      "sampleAsset": "drive:1TTcVWhsKi19FM9Tp3ZYrXiNM6pc9D1Tg",
+      "sampleTransform": {
+        "scale": 1.2075719865563928,
+        "offsetX": 0.06380535849317173,
+        "offsetY": -0.10378599327819646,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_2_copy_3",
+      "type": "image_slot",
+      "slotIndex": 7,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2600,
+      "y": 715,
+      "w": 560,
+      "h": 555,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#EDEDEB",
+      "strokeWidth": 20,
+      "sampleAsset": "drive:1Gf5DCpKCj9tLpBTTgLuRh5XJpaEZpred",
+      "sampleTransform": {
+        "scale": 1.25,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_2_copy_2",
+      "type": "image_slot",
+      "slotIndex": 5,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2600,
+      "y": 80,
+      "w": 560,
+      "h": 555,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#EDEDEB",
+      "strokeWidth": 20,
+      "sampleAsset": "drive:1vSvcEcnTBho5w-PnBgpmZyZC8aXtkvlX"
+    },
+    {
+      "id": "image_slot_2_copy",
+      "type": "image_slot",
+      "slotIndex": 4,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1160,
+      "y": 715,
+      "w": 560,
+      "h": 555,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#EEEEEC",
+      "strokeWidth": 20,
+      "sampleAsset": "drive:1r5Sxyjker1OgWtavL1QQSQbZY97V9lZ8",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": -0.1645271306090177,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "frame_frame_hand_phone_portrait",
+      "type": "group",
+      "name": "Frame · Frame_hand_phone_portrait.webp",
+      "x": 1628,
+      "y": 166,
+      "w": 1102,
+      "h": 1653,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_hand_phone_portrait_slot0",
+          "type": "image_slot",
+          "slotIndex": 3,
+          "x": 244.32465845328548,
+          "y": 36.594882763928226,
+          "w": 573.6786033286395,
+          "h": 1158.120407470199,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1pB9870sA-16-szVXjf5CqGTLAXeNSw1G",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.425891181988743,
+            "y": -0.031598513011152414,
+            "w": 1.9212007504690432,
+            "h": 1.4275092936802973
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1dR3kVg7jMUc5Yir8ZZOTqRF_JLaEoi9B"
+        },
+        {
+          "id": "frame_frame_hand_phone_portrait_png",
+          "type": "image",
+          "name": "Frame_hand_phone_portrait.webp",
+          "asset": "drive:1pB9870sA-16-szVXjf5CqGTLAXeNSw1G",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 1102.1517632430146,
+          "h": 1653.2276448645223,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_instant_square_copy_2",
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 3597,
+      "y": 270,
+      "w": 1054,
+      "h": 1348,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_instant_square_slot0_copy_2",
+          "type": "image_slot",
+          "slotIndex": 9,
+          "x": 147.1157562119385,
+          "y": 266.2981409912306,
+          "w": 760.7188153490744,
+          "h": 684.3676000998408,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.38911564625850337,
+            "w": 1.3850491862731764,
+            "h": 1.9700680272108844
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1crXjQjcEDhMFfk3_d-gJVigERmUZPwRJ",
+          "sampleTransform": {
+            "scale": 1.385104084269191,
+            "offsetX": -0.005218894439081438,
+            "offsetY": -0.09608506675470938,
+            "rotation": 0
+          }
+        },
+        {
+          "id": "frame_frame_instant_square_png_copy_2",
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 1053.6329761819302,
+          "h": 1348.250727815741,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_instant_square_copy",
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 3280,
+      "y": -219,
+      "w": 844,
+      "h": 1080,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_instant_square_slot0_copy",
+          "type": "image_slot",
+          "slotIndex": 8,
+          "x": 117.84530386740332,
+          "y": 213.31491712707182,
+          "w": 609.3646408839779,
+          "h": 548.2044198895028,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.38911564625850337,
+            "w": 1.3850491862731764,
+            "h": 1.9700680272108844
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1r-BQmeXeg63q1c5MmWenXpN5i37gGC7i",
+          "sampleTransform": {
+            "scale": 1,
+            "offsetX": 0,
+            "offsetY": -0.2824390519166263,
+            "rotation": 0
+          }
+        },
+        {
+          "id": "frame_frame_instant_square_png_copy",
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 844,
+          "h": 1080,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_2_copy_4",
+      "type": "image_slot",
+      "slotIndex": 11,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 4690,
+      "y": 196,
+      "w": 740,
+      "h": 958,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#EBECE9",
+      "strokeWidth": 20,
+      "sampleAsset": "drive:16OCnd1-zIpZpTiQSf8EQkVIWvuBQigip",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0.016095045385664225,
+        "offsetY": 0,
+        "rotation": 0
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-01T13:29:26.671Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

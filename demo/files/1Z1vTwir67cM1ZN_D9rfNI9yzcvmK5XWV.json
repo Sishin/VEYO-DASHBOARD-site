@@ -1,0 +1,547 @@
+{
+  "id": "tpl_untitled_template_63",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Food stories from Thailand",
+    "tags": [
+      "food",
+      "post",
+      "portrait"
+    ],
+    "premium": false,
+    "category": "Food"
+  },
+  "canvas": {
+    "frameCount": 5,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:17SZPmo5c2NHjDIrrHZpC-mtyxDxHsy2M"
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 113,
+      "y": 162,
+      "w": 417,
+      "h": 445,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1LLWMls5tpC5mflKNZY7hyfiLVqs250iB"
+    },
+    {
+      "id": "image_slot_copy_3",
+      "type": "image_slot",
+      "slotIndex": 4,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 550,
+      "y": 745,
+      "w": 417,
+      "h": 445,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1UR9G7hecMdJyUHyyMCvQOPmm092fel5G"
+    },
+    {
+      "id": "image_slot_copy_2",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 550,
+      "y": 279,
+      "w": 417,
+      "h": 445,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:15lLfSYuayT4hF_n2RaErcidUrB25kdu0"
+    },
+    {
+      "id": "image_slot_copy_4",
+      "type": "image_slot",
+      "slotIndex": 3,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 113,
+      "y": 628,
+      "w": 417,
+      "h": 445,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1QbyizELO7YSGyXpMkKJvXzriZzSUq_TI"
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "Food Stories",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "FascinateInline",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 113,
+      "y": 63,
+      "w": 774,
+      "h": 99,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "From Thailand 🇹🇭",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "FascinateInline",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "right",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 193,
+      "y": 1190,
+      "w": 774,
+      "h": 99,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy_5",
+      "type": "image_slot",
+      "slotIndex": 5,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1080,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1xem9NSMwHv6ly8BSsPNV4xWoPSftPj2c"
+    },
+    {
+      "id": "sticker_handdrawn_white_frame",
+      "type": "image",
+      "name": "sticker_handdrawn_white_frame.png",
+      "asset": "drive:1pe7NP_7I_VlUJwgzatiPj8KhGW5WdMps",
+      "fit": "contain",
+      "x": 1199,
+      "y": 160,
+      "w": 842,
+      "h": 1123,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_2",
+      "type": "image_slot",
+      "slotIndex": 6,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1320,
+      "y": 287,
+      "w": 600,
+      "h": 857,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1pAd0E_FWTTnsIiQnW5XGyru-3jMCgIgp"
+    },
+    {
+      "id": "image_slot_copy_6",
+      "type": "image_slot",
+      "slotIndex": 7,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2160,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1E6ywSYRrk6pKd3n_XpuO68RxzeiqRNyc"
+    },
+    {
+      "id": "sticker_handdrawn_white_frame_copy",
+      "type": "image",
+      "name": "sticker_handdrawn_white_frame.png",
+      "asset": "drive:1pe7NP_7I_VlUJwgzatiPj8KhGW5WdMps",
+      "fit": "contain",
+      "x": 2279,
+      "y": 153,
+      "w": 842,
+      "h": 1123,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_2_copy",
+      "type": "image_slot",
+      "slotIndex": 8,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2400,
+      "y": 280,
+      "w": 600,
+      "h": 857,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1QwrNj1_H-HGy7RBx-DxVLUQYGxrmhFhA"
+    },
+    {
+      "id": "image_slot_copy_7",
+      "type": "image_slot",
+      "slotIndex": 9,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3240,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1D-wyRYEo6DGLQ-gNxXqjCXaGJIUdrjfb"
+    },
+    {
+      "id": "sticker_handdrawn_white_frame_copy_2",
+      "type": "image",
+      "name": "sticker_handdrawn_white_frame.png",
+      "asset": "drive:1pe7NP_7I_VlUJwgzatiPj8KhGW5WdMps",
+      "fit": "contain",
+      "x": 3359,
+      "y": 154,
+      "w": 842,
+      "h": 1123,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_2_copy_2",
+      "type": "image_slot",
+      "slotIndex": 10,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3480,
+      "y": 281,
+      "w": 600,
+      "h": 857,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1Wl6XYt5SWHzF5T4-ufq59jArMxfnHCrp"
+    },
+    {
+      "id": "image_slot_copy_8",
+      "type": "image_slot",
+      "slotIndex": 11,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 4320,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1S4aNNWcOo7iMyo9a-F76q_Egbx9anpXt"
+    },
+    {
+      "id": "sticker_handdrawn_white_frame_copy_3",
+      "type": "image",
+      "name": "sticker_handdrawn_white_frame.png",
+      "asset": "drive:1pe7NP_7I_VlUJwgzatiPj8KhGW5WdMps",
+      "fit": "contain",
+      "x": 4439,
+      "y": 155,
+      "w": 842,
+      "h": 1123,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_2_copy_3",
+      "type": "image_slot",
+      "slotIndex": 12,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 4560,
+      "y": 282,
+      "w": 600,
+      "h": 857,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:14dCXQFwij4RlGEAY4a4bcvm3Iy8Tr9ug"
+    },
+    {
+      "id": "text_copy_2",
+      "type": "text",
+      "content": "Pad Thai",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "FascinateInline",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1233,
+      "y": 91,
+      "w": 774,
+      "h": 99,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_3",
+      "type": "text",
+      "content": "Moo Ping",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "FascinateInline",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2313,
+      "y": 91,
+      "w": 774,
+      "h": 99,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_4",
+      "type": "text",
+      "content": "Boat Noodles",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "FascinateInline",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3393,
+      "y": 91,
+      "w": 774,
+      "h": 99,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_5",
+      "type": "text",
+      "content": "Thai Comfort Food",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "FascinateInline",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 4473,
+      "y": 91,
+      "w": 774,
+      "h": 99,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-11-24T04:54:11.015Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

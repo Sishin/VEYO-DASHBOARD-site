@@ -1,0 +1,188 @@
+{
+  "id": "tpl_untitled_template_91",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Happy holidays",
+    "tags": [
+      "christmas",
+      "lifestyle",
+      "story",
+      "festive"
+    ],
+    "premium": false,
+    "category": "Christmas"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1Z8rZWQky-R7jVKvYlet_JVMvmqa0Ncbe",
+      "prefilled": true
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "Happy",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEE1D5",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 240,
+      "y": 370,
+      "w": 600,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "Holidays",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEE1D5",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 240,
+      "y": 1430,
+      "w": 600,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_with_bow",
+      "type": "group",
+      "name": "Frame · Frame_with_bow.webp",
+      "x": 108,
+      "y": 518,
+      "w": 864,
+      "h": 864,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_with_bow_slot0",
+          "type": "image_slot",
+          "slotIndex": 1,
+          "x": 270.7751196172249,
+          "y": 240.45933014354068,
+          "w": 327.9617224880383,
+          "h": 458.8708133971292,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1u8hDo78IfIv6s8KD1gEGwjHKp_FVaCwQ",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.8256302521008404,
+            "y": -0.524024024024024,
+            "w": 2.634453781512605,
+            "h": 1.8828828828828827
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1q39OFmS1PG1Jau1iCw9Z9IeLshAnzUlp"
+        },
+        {
+          "id": "frame_frame_with_bow_png",
+          "type": "image",
+          "name": "Frame_with_bow.webp",
+          "asset": "drive:1u8hDo78IfIv6s8KD1gEGwjHKp_FVaCwQ",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 864,
+          "h": 864,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-04T19:02:55.481Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}
