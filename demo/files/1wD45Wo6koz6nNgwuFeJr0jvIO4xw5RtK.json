@@ -1,0 +1,946 @@
+{
+  "id": "tpl_notes_from_2026",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Notes from 2026",
+    "tags": [
+      "2026",
+      "lifestyle",
+      "travel",
+      "post"
+    ],
+    "premium": false,
+    "category": "Lifestyle"
+  },
+  "canvas": {
+    "frameCount": 8,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1QMTs6Ct471CQJyaoSU28kT8runTE8pmx",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.057289454696801294,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 5,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 675,
+      "w": 1080,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1rjqHbsyZPOA1Vs6x_SDL8jQqxaacz49f"
+    },
+    {
+      "id": "sticker_travel_book",
+      "type": "image",
+      "name": "sticker_travel_book.png",
+      "asset": "drive:1saogNJv5ltm4EhTMyc6Cjn-evFMD_v_g",
+      "fit": "contain",
+      "x": 50,
+      "y": 430,
+      "w": 971,
+      "h": 531,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "Notes from",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 100,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 240,
+      "y": 338,
+      "w": 600,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "2026",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 200,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 236,
+      "y": 857,
+      "w": 600,
+      "h": 209,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_2",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 153,
+      "y": 485,
+      "w": 239,
+      "h": 188,
+      "rotation": 6.26,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1n93e9vBfnGzYyNxa38PRIA3fLf1T0J-g"
+    },
+    {
+      "id": "image_slot_2_copy",
+      "type": "image_slot",
+      "slotIndex": 4,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 272,
+      "y": 620,
+      "w": 198,
+      "h": 237,
+      "rotation": -4.85,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1b3a7-pGEYW0J-8QyatxRQapYoJoRH284",
+      "sampleTransform": {
+        "scale": 1.54,
+        "offsetX": 0.07153619568268053,
+        "offsetY": 0.047811533317031765,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_2_copy_2",
+      "type": "image_slot",
+      "slotIndex": 3,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 580,
+      "y": 612,
+      "w": 198,
+      "h": 237,
+      "rotation": -4.85,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1V6oPQk3up80iZz6HI9TdSG5B-gDbZrJQ",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": -0.005976441664629151,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_2_copy_3",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 742,
+      "y": 496,
+      "w": 188,
+      "h": 190,
+      "rotation": 6.26,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1u4n7fd_QiTbrh1r7W-ZeGgSW8e4i1fer",
+      "sampleTransform": {
+        "scale": 1.22,
+        "offsetX": 0.007534131247430824,
+        "offsetY": -0.08945789523265771,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "generic_washi_tape_pink",
+      "type": "image",
+      "name": "generic_washi_tape_pink.png",
+      "asset": "drive:1e49S47fflVU-7B5KVOS53ptvBzAhb7kw",
+      "fit": "contain",
+      "x": 207,
+      "y": 442,
+      "w": 154,
+      "h": 88,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "generic_washi_tape_mint",
+      "type": "image",
+      "name": "generic_washi_tape_mint.png",
+      "asset": "drive:1Fy4O4iGnVg57buEWyonU0qELNi-h5hzK",
+      "fit": "contain",
+      "x": 627,
+      "y": 552,
+      "w": 210,
+      "h": 120,
+      "rotation": 45,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "generic_washi_tape_pink_copy",
+      "type": "image",
+      "name": "generic_washi_tape_pink.png",
+      "asset": "drive:1e49S47fflVU-7B5KVOS53ptvBzAhb7kw",
+      "fit": "contain",
+      "x": 327,
+      "y": 554,
+      "w": 158,
+      "h": 90,
+      "rotation": 63.12,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "generic_washi_tape_mint_copy",
+      "type": "image",
+      "name": "generic_washi_tape_mint.png",
+      "asset": "drive:1Fy4O4iGnVg57buEWyonU0qELNi-h5hzK",
+      "fit": "contain",
+      "x": 777,
+      "y": 458,
+      "w": 126,
+      "h": 74,
+      "rotation": 8.57,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_2",
+      "type": "text",
+      "content": "hello me :)",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Allison",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 60,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#000000",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 567,
+      "y": 470,
+      "w": 205,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_3",
+      "type": "image_slot",
+      "slotIndex": 6,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2240,
+      "y": 80,
+      "w": 421,
+      "h": 595,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1m6RvUrv8aVJZfxAC9ZFhqCY7tptb18CS"
+    },
+    {
+      "id": "image_slot_3_copy",
+      "type": "image_slot",
+      "slotIndex": 7,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2739,
+      "y": 675,
+      "w": 421,
+      "h": 595,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:16-VwrYV_GkXXao_1iih_c8rqDaHpwcTh"
+    },
+    {
+      "id": "image_slot_3_copy_2",
+      "type": "image_slot",
+      "slotIndex": 8,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1159,
+      "y": 80,
+      "w": 421,
+      "h": 522,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1FoT3F5TQOmXiIKdftOl8mxamEWHYepVN",
+      "sampleTransform": {
+        "scale": 1.27,
+        "offsetX": 0.05397673490979135,
+        "offsetY": 0.012437988723055307,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_3_copy_3",
+      "type": "image_slot",
+      "slotIndex": 9,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1660,
+      "y": 82,
+      "w": 421,
+      "h": 522,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1R7oLFg7Bk_w7Nvc8HfeTk1rf9RKYo1X7"
+    },
+    {
+      "id": "image_slot_3_copy_4",
+      "type": "image_slot",
+      "slotIndex": 12,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 4400,
+      "y": 82,
+      "w": 253,
+      "h": 366,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1HMtp63EEpZjwcGdBDnsToZkhLVwSqfyY"
+    },
+    {
+      "id": "image_slot_3_copy_5",
+      "type": "image_slot",
+      "slotIndex": 10,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 4733,
+      "y": 80,
+      "w": 253,
+      "h": 366,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1wiDO0RZ0jMYIrwhhANqR8PzBsrixNltC"
+    },
+    {
+      "id": "image_slot_3_copy_6",
+      "type": "image_slot",
+      "slotIndex": 11,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 5067,
+      "y": 80,
+      "w": 253,
+      "h": 366,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1opSvb88mlEM2_IAPO92i3ZxmTP_9bfD-"
+    },
+    {
+      "id": "image_slot_3_copy_7",
+      "type": "image_slot",
+      "slotIndex": 15,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 4400,
+      "y": 530,
+      "w": 253,
+      "h": 366,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1PSoKhghYWB8pEIDYAKRtnmhYsBCzOm9D",
+      "sampleTransform": {
+        "scale": 1.21,
+        "offsetX": 0.15641304347826082,
+        "offsetY": 0.026609139809158994,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_3_copy_8",
+      "type": "image_slot",
+      "slotIndex": 13,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 4733,
+      "y": 528,
+      "w": 253,
+      "h": 366,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1oVVpCmuHUAqtlFEgp_XOhSq7A0ejwfG_",
+      "sampleTransform": {
+        "scale": 1.25,
+        "offsetX": -0.11548156328243796,
+        "offsetY": -0.04434856634859884,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_3_copy_9",
+      "type": "image_slot",
+      "slotIndex": 14,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 5067,
+      "y": 528,
+      "w": 253,
+      "h": 366,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1DWnBuWJmM6Zm0xRGmVpydbl7CsEzmLpW"
+    },
+    {
+      "id": "image_slot_3_copy_10",
+      "type": "image_slot",
+      "slotIndex": 16,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3320,
+      "y": 80,
+      "w": 920,
+      "h": 366,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:15SHxZQjIVkWkOIJymyIS3DozH3k37nWa",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.11530627250635637,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "text_copy_3",
+      "type": "text",
+      "content": "A little reminder to slow down, take it all in and enjoy the little things.",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Allison",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 60,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#000000",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2741,
+      "y": 82,
+      "w": 419,
+      "h": 517,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_4",
+      "type": "text",
+      "content": "Some of my favourite days were the ones I never planned. Simple, unhurried moments that stayed with me.",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Allison",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 60,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#000000",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2240,
+      "y": 753,
+      "w": 419,
+      "h": 517,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_5",
+      "type": "text",
+      "content": "A year of unexpected adventures, beautiful places and little moments that made the journey worthwhile.",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Allison",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 60,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#000000",
+        "align": "center",
+        "verticalAlign": "bottom",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1166,
+      "y": 1125,
+      "w": 920,
+      "h": 145,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_6",
+      "type": "text",
+      "content": "A collection of little moments, unexpected encounters and beautiful places that made this year special. Looking back, it's the simplest memories, spontaneous adventures and time spent with favourite people that mean the most.",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Allison",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 60,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#000000",
+        "align": "center",
+        "verticalAlign": "top",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 4400,
+      "y": 976,
+      "w": 920,
+      "h": 294,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_3_copy_11",
+      "type": "image_slot",
+      "slotIndex": 17,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3320,
+      "y": 904,
+      "w": 920,
+      "h": 366,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1KoPEN-i4-L2J9pCTbWEVOaxwg_TZzJFl",
+      "sampleTransform": {
+        "scale": 1.0151130646157198,
+        "offsetX": 0,
+        "offsetY": 0.30157025117047026,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "text_copy_7",
+      "type": "text",
+      "content": "A fresh start\n\nI started the year with a few plans, a little curiosity, and no idea how much would change along the way.\n\n",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Allison",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 60,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#000000",
+        "align": "center",
+        "verticalAlign": "top",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3320,
+      "y": 528,
+      "w": 920,
+      "h": 294,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_3_copy_12",
+      "type": "image_slot",
+      "slotIndex": 18,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1161,
+      "y": 679,
+      "w": 920,
+      "h": 366,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1iyAbzgQXMKacOYSkDIuiiJJhzF7PggKO",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.26359483374782294,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_3_copy_13",
+      "type": "image_slot",
+      "slotIndex": 19,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 5480,
+      "y": 80,
+      "w": 421,
+      "h": 1190,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1j3CJdN8cV4_wqQZTK_I4wRjYrvvvGepB"
+    },
+    {
+      "id": "text_copy_8",
+      "type": "text",
+      "content": "A year full of little surprises, beautiful details and moments I didn't know I'd cherish. Some memories may fade, but the feeling of being there will stay a little longer.",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Allison",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 60,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#000000",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 5981,
+      "y": 80,
+      "w": 419,
+      "h": 1190,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_3_copy_14",
+      "type": "image_slot",
+      "slotIndex": 20,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 6560,
+      "y": 80,
+      "w": 421,
+      "h": 522,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1R2Dz_onDoi7dUDdUkrknANQuigqvIML-"
+    },
+    {
+      "id": "text_copy_9",
+      "type": "text",
+      "content": "Every year brings its own surprises, new places and unexpected turns. I started this one with a little curiosity and an open mind, never quite knowing where the journey would take me.",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Allison",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 60,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#000000",
+        "align": "left",
+        "verticalAlign": "top",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 7061,
+      "y": 90,
+      "w": 419,
+      "h": 517,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_3_copy_15",
+      "type": "image_slot",
+      "slotIndex": 21,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 6560,
+      "y": 682,
+      "w": 920,
+      "h": 588,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:17sUHYDNeTEaj0gaaKjVkmb96LF0KjjZC"
+    },
+    {
+      "id": "image_slot_3_copy_16",
+      "type": "image_slot",
+      "slotIndex": 22,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 7640,
+      "y": 80,
+      "w": 920,
+      "h": 1190,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1lQ1NOBFrRvwO0JHgFqp2ZNYuMaMK0KGr",
+      "sampleTransform": {
+        "scale": 1.38,
+        "offsetX": 0.0489462132802561,
+        "offsetY": -0.01892038496547729,
+        "rotation": 0
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-20T04:52:15.330Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

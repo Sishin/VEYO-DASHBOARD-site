@@ -1,0 +1,124 @@
+{
+  "id": "tpl_untitled_template_82",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Now Playing",
+    "tags": [
+      "story",
+      "minimal"
+    ],
+    "premium": false,
+    "category": "Lifestyle"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1sA8nr1owoAwZFh9AIeIgM1NlYMyeYYqi"
+    },
+    {
+      "id": "frame_frame_music_player",
+      "type": "group",
+      "name": "Frame · Frame_music_player.webp",
+      "x": 108,
+      "y": 312,
+      "w": 864,
+      "h": 1296,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_music_player_slot0",
+          "type": "image_slot",
+          "slotIndex": 1,
+          "x": 86.0625,
+          "y": 201.65625,
+          "w": 691.875,
+          "h": 653.0625,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1Hu3E9XkJqg_hohf8Et-3kOrIFDu1e04W",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.12439024390243902,
+            "y": -0.3087855297157623,
+            "w": 1.248780487804878,
+            "h": 1.9844961240310077
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1IvPQ_aH0LQd62Luad2SghRYpc-7Aio2f",
+          "allowVideo": true
+        },
+        {
+          "id": "frame_frame_music_player_png",
+          "type": "image",
+          "name": "Frame_music_player.webp",
+          "asset": "drive:1Hu3E9XkJqg_hohf8Et-3kOrIFDu1e04W",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 864,
+          "h": 1296,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-01T13:17:29.459Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

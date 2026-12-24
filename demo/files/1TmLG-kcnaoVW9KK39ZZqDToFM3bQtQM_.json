@@ -1,0 +1,132 @@
+{
+  "id": "tpl_untitled_template_97",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Chiang Mai",
+    "tags": [
+      "thailand",
+      "travel",
+      "post",
+      "portrait",
+      "chiang mai"
+    ],
+    "premium": false,
+    "category": "travel"
+  },
+  "canvas": {
+    "frameCount": 3,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:16tjBmVtfsa8nSR5UFd0hJu5P8jSsnc9b"
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1080,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1Kh-jh320Gb39Z_qd-lcYuJ7BFFyiWORc"
+    },
+    {
+      "id": "image_slot_copy_2",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2160,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:16QC3CuIqMPSKVyQ3L_Fr5FZThb-Yu9YS"
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "Chiang Mai",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "SpecialGothicCondensedOne",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 600,
+        "lineHeight": 1.2,
+        "color": "#F2E445",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0,
+        "letterSpacing": -35
+      },
+      "x": 0,
+      "y": 430,
+      "w": 3240,
+      "h": 571,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-11T12:13:11.103Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

@@ -1,0 +1,692 @@
+{
+  "id": "tpl_12_months_of_2026",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "12 months of 2026 story",
+    "tags": [
+      "story",
+      "recap",
+      "2026",
+      "months",
+      "photo dump"
+    ],
+    "premium": false,
+    "category": "Lifestyle"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#FFFFFF",
+    "icon": "none",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "photo_jan",
+      "name": "January photo",
+      "x": 20,
+      "y": 20,
+      "w": 333,
+      "h": 400,
+      "cornerRadius": 34,
+      "sampleAsset": "drive:1u9RN-_NZCUhMXYze7hwTsk3SFm-_0xNH",
+      "slotIndex": 0
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "photo_feb",
+      "name": "February photo",
+      "x": 373,
+      "y": 20,
+      "w": 333,
+      "h": 520,
+      "cornerRadius": 34,
+      "sampleAsset": "drive:1h977lz95TXGoCd8se58TDKVKBNvHF4jM",
+      "slotIndex": 1
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "photo_mar",
+      "name": "March photo",
+      "x": 726,
+      "y": 20,
+      "w": 333,
+      "h": 360,
+      "cornerRadius": 34,
+      "sampleAsset": "drive:1ocuK-dkXJbE9X87MrIfDVoPzkc8ZX3zK",
+      "slotIndex": 2
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "photo_apr",
+      "name": "April photo",
+      "x": 20,
+      "y": 440,
+      "w": 333,
+      "h": 520,
+      "cornerRadius": 34,
+      "sampleAsset": "drive:1y6Yt3Vbytlgb4JGhuuh4l5vTxj2cYHba",
+      "slotIndex": 3
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "photo_may",
+      "name": "May photo",
+      "x": 373,
+      "y": 560,
+      "w": 333,
+      "h": 380,
+      "cornerRadius": 34,
+      "sampleAsset": "drive:1XcK2IL1c01DixRIeX8IiVbUEF3q9mEv6",
+      "slotIndex": 4
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "photo_jun",
+      "name": "June photo",
+      "x": 726,
+      "y": 400,
+      "w": 333,
+      "h": 480,
+      "cornerRadius": 34,
+      "sampleAsset": "drive:1g3zkFmpts0Nxd5e2TBYmw2dARxONIe3j",
+      "slotIndex": 5
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "photo_jul",
+      "name": "July photo",
+      "x": 20,
+      "y": 980,
+      "w": 333,
+      "h": 380,
+      "cornerRadius": 34,
+      "sampleAsset": "drive:1NMTmqgKcmhwEbkO--b5-dauJ82XztyZq",
+      "slotIndex": 6
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "photo_aug",
+      "name": "August photo",
+      "x": 373,
+      "y": 960,
+      "w": 333,
+      "h": 520,
+      "cornerRadius": 34,
+      "sampleAsset": "drive:1WByxLBGFQulfP15YczpXcTZ0oUUSpByL",
+      "slotIndex": 7
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "photo_sep",
+      "name": "September photo",
+      "x": 726,
+      "y": 900,
+      "w": 333,
+      "h": 540,
+      "cornerRadius": 34,
+      "sampleAsset": "drive:1_VgGeXeMFNSDkIeQlk0jxXQaaz6gon3G",
+      "slotIndex": 8
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "photo_oct",
+      "name": "October photo",
+      "x": 20,
+      "y": 1380,
+      "w": 333,
+      "h": 520,
+      "cornerRadius": 34,
+      "sampleAsset": "drive:1mx77Vf97ptaUQPNvrbOvzATl7UcecVR_",
+      "slotIndex": 9
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "photo_nov",
+      "name": "November photo",
+      "x": 373,
+      "y": 1500,
+      "w": 333,
+      "h": 400,
+      "cornerRadius": 34,
+      "sampleAsset": "drive:1_VmTEPy9mhgubD-KG6S5T_7fI8xrRlJZ",
+      "slotIndex": 10
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "photo_dec",
+      "name": "December photo",
+      "x": 726,
+      "y": 1460,
+      "w": 333,
+      "h": 440,
+      "cornerRadius": 34,
+      "sampleAsset": "drive:1PzeoEBQkwbRtHwlkjraNwbAjaGpl4wa7",
+      "slotIndex": 11
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 31,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "name_jan",
+      "name": "January",
+      "x": 32,
+      "y": 170,
+      "w": 309,
+      "h": 100,
+      "content": "January",
+      "style": {
+        "fontFamily": "SairaExtraCondensed",
+        "fontWeight": 600,
+        "fontStyle": "normal",
+        "fontSize": 62,
+        "lineHeight": 1.1,
+        "letterSpacing": 3,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "uppercase"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 25,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "name_feb",
+      "name": "February",
+      "x": 385,
+      "y": 230,
+      "w": 309,
+      "h": 100,
+      "content": "February",
+      "style": {
+        "fontFamily": "Chewy",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 23,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "name_mar",
+      "name": "March",
+      "x": 738,
+      "y": 150,
+      "w": 309,
+      "h": 100,
+      "content": "March",
+      "style": {
+        "fontFamily": "AlfaSlabOne",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 46,
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 29,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "name_apr",
+      "name": "April",
+      "x": 32,
+      "y": 650,
+      "w": 309,
+      "h": 100,
+      "content": "April",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 600,
+        "fontStyle": "normal",
+        "fontSize": 58,
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 30,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "name_may",
+      "name": "May",
+      "x": 385,
+      "y": 700,
+      "w": 309,
+      "h": 100,
+      "content": "May",
+      "style": {
+        "fontFamily": "FascinateInline",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 60,
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 25,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "name_jun",
+      "name": "June",
+      "x": 738,
+      "y": 590,
+      "w": 309,
+      "h": 100,
+      "content": "June",
+      "style": {
+        "fontFamily": "BrunoAce",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 27,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "name_jul",
+      "name": "July",
+      "x": 32,
+      "y": 1120,
+      "w": 309,
+      "h": 100,
+      "content": "July",
+      "style": {
+        "fontFamily": "FingerPaint",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 54,
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 22,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "name_aug",
+      "name": "August",
+      "x": 385,
+      "y": 1170,
+      "w": 309,
+      "h": 100,
+      "content": "August",
+      "style": {
+        "fontFamily": "MomoTrustDisplay",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 44,
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 30,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "name_sep",
+      "name": "September",
+      "x": 738,
+      "y": 1120,
+      "w": 309,
+      "h": 100,
+      "content": "September",
+      "style": {
+        "fontFamily": "Caveat",
+        "fontWeight": 600,
+        "fontStyle": "normal",
+        "fontSize": 60,
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 22,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "name_oct",
+      "name": "October",
+      "x": 32,
+      "y": 1590,
+      "w": 309,
+      "h": 100,
+      "content": "October",
+      "style": {
+        "fontFamily": "GloriaHallelujah",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 44,
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 40,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "name_nov",
+      "name": "November",
+      "x": 385,
+      "y": 1650,
+      "w": 309,
+      "h": 100,
+      "content": "November",
+      "style": {
+        "fontFamily": "ReenieBeanie",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 80,
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 28,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "name_dec",
+      "name": "December",
+      "x": 738,
+      "y": 1630,
+      "w": 309,
+      "h": 100,
+      "content": "December",
+      "style": {
+        "fontFamily": "SpecialGothicCondensedOne",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 56,
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "uppercase"
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-22T10:20:31.391Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

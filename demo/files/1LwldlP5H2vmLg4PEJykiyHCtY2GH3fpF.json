@@ -1,0 +1,91 @@
+{
+  "id": "tpl_untitled_template_80",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Sepia Stories",
+    "tags": [
+      "story",
+      "minimal"
+    ],
+    "premium": false,
+    "category": "Lifestyle"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 240,
+      "y": 472,
+      "w": 600,
+      "h": 448,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1M75yUc1OuUAG0zjwheHguB3L-UKVgGEt",
+      "sampleTransform": {
+        "scale": 1.15,
+        "offsetX": 0.0327198364008179,
+        "offsetY": 0.008764241893076325,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 240,
+      "y": 1000,
+      "w": 600,
+      "h": 448,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1W7j-I3-pRcLRYyDtKjv9K5HsE-UjHUsz",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.175284837861525,
+        "rotation": 0
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-01T14:08:22.280Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

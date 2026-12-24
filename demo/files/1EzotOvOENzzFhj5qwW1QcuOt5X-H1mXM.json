@@ -1,0 +1,325 @@
+{
+  "id": "tpl_cozy_days",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Cozy days",
+    "tags": [
+      "video",
+      "story",
+      "lifestyle",
+      "cozy",
+      "photo dump"
+    ],
+    "premium": false,
+    "category": "Lifestyle"
+  },
+  "canvas": {
+    "background": {
+      "color": "#050908",
+      "type": "solid"
+    },
+    "frameCount": 1,
+    "frameSize": {
+      "h": 1350,
+      "w": 1080
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "allowUserTransform": true,
+      "allowVideo": true,
+      "cornerRadius": [
+        0,
+        0,
+        46.41,
+        46.41
+      ],
+      "fit": "cover",
+      "h": 379.69,
+      "id": "clip_1",
+      "name": "Top left",
+      "rotation": 0,
+      "sampleAsset": "drive:190Xg5r7J0ygQQRLpYo0RfdLRWk4AV3sx",
+      "slotIndex": 0,
+      "type": "image_slot",
+      "userLocked": {
+        "delete": true,
+        "move": true,
+        "resize": true,
+        "rotate": true
+      },
+      "w": 480,
+      "x": 45,
+      "y": 0
+    },
+    {
+      "allowUserTransform": true,
+      "allowVideo": true,
+      "cornerRadius": 46.41,
+      "fit": "cover",
+      "h": 339.61,
+      "id": "clip_2",
+      "name": "Top right",
+      "rotation": 0,
+      "sampleAsset": "drive:1j4BPHA1roIA747jg93EykX4D1PtW0rHw",
+      "slotIndex": 1,
+      "type": "image_slot",
+      "userLocked": {
+        "delete": true,
+        "move": true,
+        "resize": true,
+        "rotate": true
+      },
+      "w": 480,
+      "x": 555,
+      "y": 61.17
+    },
+    {
+      "allowUserTransform": true,
+      "allowVideo": true,
+      "cornerRadius": 46.41,
+      "fit": "cover",
+      "h": 605.39,
+      "id": "clip_3",
+      "name": "Middle left",
+      "rotation": 0,
+      "sampleAsset": "drive:1vpOcKOl_vzzkQIP5JZHb_22BQdJH7b6I",
+      "slotIndex": 2,
+      "type": "image_slot",
+      "userLocked": {
+        "delete": true,
+        "move": true,
+        "resize": true,
+        "rotate": true
+      },
+      "w": 480,
+      "x": 45,
+      "y": 419.77
+    },
+    {
+      "allowUserTransform": true,
+      "allowVideo": true,
+      "cornerRadius": 46.41,
+      "fit": "cover",
+      "h": 455.63,
+      "id": "clip_4",
+      "name": "Middle right",
+      "rotation": 0,
+      "sampleAsset": "drive:1LwoK2rctQt60eUbVQqVbI6o95Lraqhu5",
+      "slotIndex": 3,
+      "type": "image_slot",
+      "userLocked": {
+        "delete": true,
+        "move": true,
+        "resize": true,
+        "rotate": true
+      },
+      "w": 480,
+      "x": 555,
+      "y": 440.86
+    },
+    {
+      "allowUserTransform": true,
+      "allowVideo": true,
+      "cornerRadius": [
+        46.41,
+        46.41,
+        0,
+        0
+      ],
+      "fit": "cover",
+      "h": 284.77,
+      "id": "clip_5",
+      "name": "Bottom left",
+      "rotation": 0,
+      "sampleAsset": "drive:18u5CEO_-4AKhoEZ25GAuLnKQcC_VoH3X",
+      "sampleTransform": {
+        "offsetX": 0,
+        "offsetY": -0.3,
+        "rotation": 0,
+        "scale": 1
+      },
+      "slotIndex": 4,
+      "type": "image_slot",
+      "userLocked": {
+        "delete": true,
+        "move": true,
+        "resize": true,
+        "rotate": true
+      },
+      "w": 480,
+      "x": 45,
+      "y": 1065.23
+    },
+    {
+      "allowUserTransform": true,
+      "allowVideo": true,
+      "cornerRadius": [
+        46.41,
+        46.41,
+        0,
+        0
+      ],
+      "fit": "cover",
+      "h": 413.44,
+      "id": "clip_6",
+      "name": "Bottom right",
+      "rotation": 0,
+      "sampleAsset": "drive:1EYnB3p4A7eCXOS5xr7wPddLev92IFE-O",
+      "slotIndex": 5,
+      "type": "image_slot",
+      "userLocked": {
+        "delete": true,
+        "move": true,
+        "resize": true,
+        "rotate": true
+      },
+      "w": 480,
+      "x": 555,
+      "y": 936.56
+    }
+  ],
+  "animation": {
+    "durationMs": 9000,
+    "tracks": [
+      {
+        "keyframes": [
+          {
+            "easing": "hold",
+            "t": 0,
+            "value": 0
+          },
+          {
+            "easing": "linear",
+            "t": 130,
+            "value": 1
+          },
+          {
+            "easing": "linear",
+            "t": 9000,
+            "value": 1
+          }
+        ],
+        "layerId": "clip_1",
+        "property": "opacity"
+      },
+      {
+        "keyframes": [
+          {
+            "easing": "hold",
+            "t": 0,
+            "value": 0
+          },
+          {
+            "easing": "linear",
+            "t": 530,
+            "value": 1
+          },
+          {
+            "easing": "linear",
+            "t": 9000,
+            "value": 1
+          }
+        ],
+        "layerId": "clip_2",
+        "property": "opacity"
+      },
+      {
+        "keyframes": [
+          {
+            "easing": "hold",
+            "t": 0,
+            "value": 0
+          },
+          {
+            "easing": "linear",
+            "t": 1070,
+            "value": 1
+          },
+          {
+            "easing": "linear",
+            "t": 9000,
+            "value": 1
+          }
+        ],
+        "layerId": "clip_3",
+        "property": "opacity"
+      },
+      {
+        "keyframes": [
+          {
+            "easing": "hold",
+            "t": 0,
+            "value": 0
+          },
+          {
+            "easing": "linear",
+            "t": 1500,
+            "value": 1
+          },
+          {
+            "easing": "linear",
+            "t": 9000,
+            "value": 1
+          }
+        ],
+        "layerId": "clip_4",
+        "property": "opacity"
+      },
+      {
+        "keyframes": [
+          {
+            "easing": "hold",
+            "t": 0,
+            "value": 0
+          },
+          {
+            "easing": "linear",
+            "t": 1970,
+            "value": 1
+          },
+          {
+            "easing": "linear",
+            "t": 9000,
+            "value": 1
+          }
+        ],
+        "layerId": "clip_5",
+        "property": "opacity"
+      },
+      {
+        "keyframes": [
+          {
+            "easing": "hold",
+            "t": 0,
+            "value": 0
+          },
+          {
+            "easing": "linear",
+            "t": 2500,
+            "value": 1
+          },
+          {
+            "easing": "linear",
+            "t": 9000,
+            "value": 1
+          }
+        ],
+        "layerId": "clip_6",
+        "property": "opacity"
+      }
+    ]
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-24T05:14:59.387Z",
+  "updatedBy": "shreyas2888@gmail.com",
+  "kind": "video"
+}

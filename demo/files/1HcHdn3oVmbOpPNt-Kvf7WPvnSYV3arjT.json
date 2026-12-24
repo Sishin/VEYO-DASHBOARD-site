@@ -1,0 +1,214 @@
+{
+  "id": "tpl_untitled_template",
+  "schemaVersion": 1,
+  "status": "archived",
+  "meta": {
+    "name": "Untitled template",
+    "tags": [],
+    "premium": false,
+    "category": ""
+  },
+  "canvas": {
+    "frameCount": 3,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "text",
+      "type": "text",
+      "content": "Your text",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "ReenieBeanie",
+        "fontWeight": 600,
+        "fontStyle": "normal",
+        "fontSize": 100,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      },
+      "x": 240,
+      "y": 135,
+      "w": 600,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleContent": "Life in Sweden"
+    },
+    {
+      "id": "paper_map_vintage_copy",
+      "type": "image",
+      "name": "paper_map_vintage.jpg",
+      "asset": "drive:1ULtIdkUrBGsF4HwneRjsKgob0TJXb66K",
+      "fit": "cover",
+      "x": 1080,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "paper_map_vintage_copy_2",
+      "type": "image",
+      "name": "paper_map_vintage.jpg",
+      "asset": "drive:1ULtIdkUrBGsF4HwneRjsKgob0TJXb66K",
+      "fit": "cover",
+      "x": 2160,
+      "y": 0,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "paper_map_vintage_copy_3",
+      "type": "image",
+      "name": "paper_map_vintage.jpg",
+      "asset": "drive:1ULtIdkUrBGsF4HwneRjsKgob0TJXb66K",
+      "fit": "cover",
+      "x": 2700,
+      "y": 0,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "paper_map_vintage_copy_4",
+      "type": "image",
+      "name": "paper_map_vintage.jpg",
+      "asset": "drive:1ULtIdkUrBGsF4HwneRjsKgob0TJXb66K",
+      "fit": "cover",
+      "x": 2700,
+      "y": 675,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "paper_map_vintage_copy_5",
+      "type": "image",
+      "name": "paper_map_vintage.jpg",
+      "asset": "drive:1ULtIdkUrBGsF4HwneRjsKgob0TJXb66K",
+      "fit": "cover",
+      "x": 2160,
+      "y": 675,
+      "w": 540,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_paper_border_portrait_no_padding",
+      "type": "group",
+      "name": "Frame · Frame_paper_border_portrait_no_padding.png",
+      "x": 97,
+      "y": -364,
+      "w": 1487,
+      "h": 1900,
+      "rotation": 19.16,
+      "children": [
+        {
+          "id": "frame_frame_paper_border_portrait_no_padding_slot0",
+          "type": "image_slot",
+          "slotIndex": 0,
+          "x": 158.81598732678776,
+          "y": 164.48798687417337,
+          "w": 1168.4319067613674,
+          "h": 1565.4718750783395,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1smGnuE9cDNJNoUfGh1SDmMXZn50eRl9s"
+        },
+        {
+          "id": "frame_frame_paper_border_portrait_no_padding_png",
+          "type": "image",
+          "name": "Frame_paper_border_portrait_no_padding.png",
+          "asset": "drive:1TjpJDkKDaWbzQD2gumLyv5nkejcpp8ED",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 1486.6678443297108,
+          "h": 1900.1198483740716,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-10-03T04:49:47.394Z",
+  "updatedBy": "designer@veyo.local"
+}

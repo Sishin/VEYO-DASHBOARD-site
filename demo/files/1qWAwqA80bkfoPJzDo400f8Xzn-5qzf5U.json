@@ -1,0 +1,270 @@
+{
+  "id": "tpl_untitled_template_93",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Olivia James",
+    "tags": [
+      "wedding",
+      "story",
+      "save the date"
+    ],
+    "premium": false,
+    "category": "Wedding"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot_copy_2",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1bbr_VW9Z_XdTItwajIgirYWVrMAqwcZc",
+      "prefilled": true
+    },
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 480,
+      "y": 960,
+      "w": 600,
+      "h": 960,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1HHQJEL0vi1OK4-uzIup9sIgtICfUrN92",
+      "sampleTransform": {
+        "scale": 1.75,
+        "offsetX": 0.30667800421631153,
+        "offsetY": -0.19222903885480586,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 480,
+      "y": 0,
+      "w": 600,
+      "h": 960,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:14sOGQc4POVfUGQtY5EWaxMCyBjvzmCto",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": -0.0065439672801636565,
+        "offsetY": 0,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "Olivia",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Allison",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 400,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#B6B81E",
+        "align": "left",
+        "verticalAlign": "top",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 275,
+      "y": 542,
+      "w": 880,
+      "h": 482,
+      "rotation": -9.33,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "James",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Allison",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 400,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#B6B81E",
+        "align": "left",
+        "verticalAlign": "top",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 82,
+      "y": 818,
+      "w": 860,
+      "h": 482,
+      "rotation": -9.33,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_2",
+      "type": "text",
+      "content": "FORMAL INVITE TO FOLLOW",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0,
+        "fontSize": 35
+      },
+      "x": 36,
+      "y": 1396,
+      "w": 793,
+      "h": 95,
+      "rotation": -90,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "opacity": 0.59
+    },
+    {
+      "id": "text_2_copy",
+      "type": "text",
+      "content": "JUNE 14, 227 · LONDON",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "right",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0,
+        "fontSize": 35
+      },
+      "x": 36,
+      "y": 431,
+      "w": 793,
+      "h": 95,
+      "rotation": -90,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "opacity": 0.59
+    },
+    {
+      "id": "text_2_copy_2",
+      "type": "text",
+      "content": "SAVE THE DATE",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "right",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0,
+        "fontSize": 35
+      },
+      "x": -40,
+      "y": 450,
+      "w": 793,
+      "h": 57,
+      "rotation": -90,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "opacity": 0.59
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-08T15:34:15.572Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

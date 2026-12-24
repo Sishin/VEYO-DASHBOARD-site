@@ -1,0 +1,281 @@
+{
+  "id": "tpl_2025_recap_calendar",
+  "schemaVersion": 1,
+  "status": "draft",
+  "meta": {
+    "name": "2025 Recap Calendar",
+    "tags": [],
+    "premium": false,
+    "category": ""
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1440
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1440,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "bg_room",
+      "sampleAsset": "drive:11KGS1_SnzeA-Xfj4A_GhXWCUz__riahb"
+    },
+    {
+      "id": "image",
+      "type": "image",
+      "fit": "contain",
+      "replaceable": false,
+      "asset": "drive:1CKtKl2TXflfQt9ntIiXIWjkMe0_TvkmU",
+      "x": 250,
+      "y": 300,
+      "w": 580,
+      "h": 773,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "year_calendar"
+    },
+    {
+      "id": "polaroid",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 1,
+        "sampleAsset": "drive:1WAOC06GqbhXglrMbNBMYk2FUL0d9WJtf"
+      },
+      "x": 60,
+      "y": 420,
+      "w": 260,
+      "h": 306,
+      "rotation": -6,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "polaroid_1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 2,
+        "sampleAsset": "drive:1xxziTLQZUUCTFmDfjTArAw99LHK0w8QD"
+      },
+      "x": 590,
+      "y": 390,
+      "w": 260,
+      "h": 306,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "polaroid_2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_2",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 3,
+        "sampleAsset": "drive:1oKwXnPnmKaf1s2JEyWTFJd1CDG5WK7_B"
+      },
+      "x": 390,
+      "y": 610,
+      "w": 260,
+      "h": 306,
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "polaroid_3",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_3",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 4,
+        "sampleAsset": "drive:1DyYVCSHo4ls3TIEE9ymlC98hksop4-KW"
+      },
+      "x": 770,
+      "y": 650,
+      "w": 260,
+      "h": 306,
+      "rotation": 7,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "polaroid_4",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_4",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 5,
+        "sampleAsset": "drive:1JI5DyZNwsc7kGkNoqGIqdlp9QiejoqZq"
+      },
+      "x": 80,
+      "y": 800,
+      "w": 260,
+      "h": 306,
+      "rotation": 4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "polaroid_5",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_5",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 6,
+        "sampleAsset": "drive:1SvgG7VGMBkiiGv_M9aQiB7HnYPlcuXfC"
+      },
+      "x": 610,
+      "y": 850,
+      "w": 260,
+      "h": 306,
+      "rotation": -5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "polaroid_6",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-20T18:19:44.454Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

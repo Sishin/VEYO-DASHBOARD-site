@@ -1,0 +1,186 @@
+{
+  "id": "tpl_pintrest_story",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "London story",
+    "tags": [
+      "travel",
+      "story"
+    ],
+    "premium": false,
+    "category": "Travel"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "shape",
+      "type": "shape",
+      "shape": "rect",
+      "fill": "#000000",
+      "strokeWidth": 0,
+      "cornerRadius": 0,
+      "x": 0,
+      "y": -2,
+      "w": 1080,
+      "h": 1922,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 40,
+      "y": -40,
+      "w": 480,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1jMjNsOwFplH6_0U_u8Wl7UE_AA7jFmxG",
+      "cornerRadius": 50
+    },
+    {
+      "id": "image_slot_copy_2",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 560,
+      "y": 38,
+      "w": 480,
+      "h": 429,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1vUPBGy28NdP2kAjHdaxps8NKL-V7wx7C",
+      "cornerRadius": 50
+    },
+    {
+      "id": "image_slot_copy_3",
+      "type": "image_slot",
+      "slotIndex": 3,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 40,
+      "y": 675,
+      "w": 480,
+      "h": 767,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1ZNNuuiVsLw5IgATbcEh0_qUgZPD4iOfw",
+      "cornerRadius": 50
+    },
+    {
+      "id": "image_slot_copy_4",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 560,
+      "y": 507,
+      "w": 480,
+      "h": 750,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1qVVASvzOUxugwv5bNDEyV4F_3huC-ymA",
+      "cornerRadius": 50
+    },
+    {
+      "id": "image_slot_copy_5",
+      "type": "image_slot",
+      "slotIndex": 5,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 40,
+      "y": 1482,
+      "w": 480,
+      "h": 398,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1kVPHc_wLof_ROP5neVfOX4VgvNTSpkvJ",
+      "cornerRadius": 50,
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.1489066816477246,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy_6",
+      "type": "image_slot",
+      "slotIndex": 4,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 560,
+      "y": 1297,
+      "w": 480,
+      "h": 664,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1zasifQOBUkh9XjD6WWNcSwS5J_jB3lJP",
+      "cornerRadius": 50
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-01T13:15:11.542Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

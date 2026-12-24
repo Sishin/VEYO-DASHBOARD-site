@@ -1,0 +1,119 @@
+{
+  "id": "tpl_untitled_template_88",
+  "schemaVersion": 1,
+  "status": "draft",
+  "meta": {
+    "name": "Untitled template",
+    "tags": [],
+    "premium": false,
+    "category": ""
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:187Pwh84kpMYj3hBpabEMKpsDLI0n-o-4"
+    },
+    {
+      "id": "frame_frame_stamp_thin_portrait_white",
+      "type": "group",
+      "name": "Frame · Frame_stamp_thin_portrait_white.webp",
+      "x": 286,
+      "y": 621,
+      "w": 509,
+      "h": 679,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_slot0",
+          "type": "image_slot",
+          "slotIndex": 1,
+          "x": 59.97456427690848,
+          "y": 70.75124379541552,
+          "w": 389.36611651649173,
+          "h": 536.9597707916967,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1zZ5qEQNuzaqIjv2fnnBBxkBnj4p6b4Yh",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.15403128760529483,
+            "y": -0.1317626527050611,
+            "w": 1.3068592057761734,
+            "h": 1.2635253054101223
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_png",
+          "type": "image",
+          "name": "Frame_stamp_thin_portrait_white.webp",
+          "asset": "drive:1zZ5qEQNuzaqIjv2fnnBBxkBnj4p6b4Yh",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 508.84669378689546,
+          "h": 678.4622583825277,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-03T13:33:10.495Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

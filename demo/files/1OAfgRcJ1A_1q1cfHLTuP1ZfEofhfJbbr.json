@@ -1,0 +1,2361 @@
+{
+  "id": "tpl_november_stamp_log",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "November stamp series",
+    "tags": [
+      "november",
+      "lifestyle",
+      "post",
+      "portrait"
+    ],
+    "premium": false,
+    "category": "Autumn"
+  },
+  "canvas": {
+    "frameCount": 4,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "shape_copy_3",
+      "type": "shape",
+      "shape": "rect",
+      "fill": "#FFFFFF",
+      "strokeWidth": 0,
+      "cornerRadius": 0,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "shape_copy_2",
+      "type": "shape",
+      "shape": "rect",
+      "fill": "#52370A",
+      "strokeWidth": 0,
+      "cornerRadius": 0,
+      "x": 1080,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "shape_copy",
+      "type": "shape",
+      "shape": "rect",
+      "fill": "#541B07",
+      "strokeWidth": 0,
+      "cornerRadius": 0,
+      "x": 2160,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 55,
+      "y": 98,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0",
+          "type": "image_slot",
+          "slotIndex": 0,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1WVW46wb3xhAA-6WgHFECAGXIAZejB58p"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 550,
+      "y": 98,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy",
+          "type": "image_slot",
+          "slotIndex": 1,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:10rRRwLRGsUKHGVFfcCGdeUeI1txDYfN3"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "November, in little details",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 32,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 75,
+      "y": 35,
+      "w": 600,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "01. Rain-kissed leaves",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 75,
+      "y": 439,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_2",
+      "type": "text",
+      "content": "02. Autumn colours",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 570,
+      "y": 439,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_2",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 55,
+      "y": 504,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_2",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_2",
+          "type": "image_slot",
+          "slotIndex": 2,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1st1s4uhCLRRWjNTt_tRsClnJzHwZwq9c",
+          "sampleTransform": {
+            "scale": 1,
+            "offsetX": 0,
+            "offsetY": -0.10958699844204736,
+            "rotation": 0
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_3",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 550,
+      "y": 504,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_3",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_3",
+          "type": "image_slot",
+          "slotIndex": 3,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1UzPxB2h0TrMIDPUid6Ypydi-NSKHyWz-"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_3",
+      "type": "text",
+      "content": "04. Little things on the ground",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 570,
+      "y": 845,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_4",
+      "type": "text",
+      "content": "03. By the water",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 75,
+      "y": 845,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_4",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 55,
+      "y": 910,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_4",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_4",
+          "type": "image_slot",
+          "slotIndex": 4,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1TFabZbWW5nsR_3b8ZAc8_gSLcFFMaXMi"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_5",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 550,
+      "y": 910,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_5",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_5",
+          "type": "image_slot",
+          "slotIndex": 5,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1TK8xLuR-qk-jwydCcsTHPwVUEHHQ8O8t",
+          "sampleTransform": {
+            "scale": 1.34,
+            "offsetX": 0.02241552240860069,
+            "offsetY": -0.8076874298112087,
+            "rotation": 0
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_5",
+      "type": "text",
+      "content": "06. Quiet autumn walks",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 570,
+      "y": 1251,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_6",
+      "type": "text",
+      "content": "05. Fallen favourites",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#1F1F1F",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 75,
+      "y": 1251,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_6",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 1135,
+      "y": 98,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_6",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_6",
+          "type": "image_slot",
+          "slotIndex": 6,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1gQwddm3KNnLZLX_2LdONeka6wLe5n-oa"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_7",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 1630,
+      "y": 98,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_7",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_7",
+          "type": "image_slot",
+          "slotIndex": 7,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:19LlJYrgO1_1GyDRY-epoaAaoFdLmV_rj",
+          "sampleTransform": {
+            "scale": 1,
+            "offsetX": 5.980296402201188e-17,
+            "offsetY": -0.23317846887729882,
+            "rotation": 0
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_7",
+      "type": "text",
+      "content": "In the quiet",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 32,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1155,
+      "y": 35,
+      "w": 600,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_8",
+      "type": "text",
+      "content": "07. Looking up",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1155,
+      "y": 439,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_9",
+      "type": "text",
+      "content": "08. Golden horizons",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1650,
+      "y": 439,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_8",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 1135,
+      "y": 504,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_8",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_8",
+          "type": "image_slot",
+          "slotIndex": 8,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1Nj8PHmAG1q0fSOQ4IRquL4EeOcAlCxcr"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_9",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 1630,
+      "y": 504,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_9",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_9",
+          "type": "image_slot",
+          "slotIndex": 9,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1CkZAzpxi2Md9CAxB4qQ4yUvq9hyLCs-m",
+          "sampleTransform": {
+            "scale": 1,
+            "offsetX": 0,
+            "offsetY": -0.08394424879582765,
+            "rotation": 0
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_10",
+      "type": "text",
+      "content": "10. A little snow",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1650,
+      "y": 845,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_11",
+      "type": "text",
+      "content": "09. Taking the long way",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1155,
+      "y": 845,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_10",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 1135,
+      "y": 910,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_10",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_10",
+          "type": "image_slot",
+          "slotIndex": 10,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1yTp5gVxo07YxwmXpGIrRy-Odmt9pI4oZ"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_11",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 1630,
+      "y": 910,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_11",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_11",
+          "type": "image_slot",
+          "slotIndex": 11,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1tsxI0lkOF7dL_9SEabFhc9HuaEG0HtiG",
+          "sampleTransform": {
+            "scale": 1.030454533953516,
+            "offsetX": 0,
+            "offsetY": 0,
+            "rotation": 0
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_12",
+      "type": "text",
+      "content": "12. Little details",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1650,
+      "y": 1251,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_13",
+      "type": "text",
+      "content": "11. Chasing the light",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1155,
+      "y": 1251,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_12",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 2215,
+      "y": 105,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_12",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_12",
+          "type": "image_slot",
+          "slotIndex": 12,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1rRewqLqrLeHBBK956VnttUwkEC6gPAGj"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_13",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 2710,
+      "y": 105,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_13",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_13",
+          "type": "image_slot",
+          "slotIndex": 13,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1zT6urc3pVPLQHJQv0a2-nv9i1RZZPSu4"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_14",
+      "type": "text",
+      "content": "As it happened",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 32,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2235,
+      "y": 42,
+      "w": 600,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_15",
+      "type": "text",
+      "content": "13. Cosy days",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2235,
+      "y": 446,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_16",
+      "type": "text",
+      "content": "14. Morning walks",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2730,
+      "y": 446,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_14",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 2215,
+      "y": 511,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_14",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_14",
+          "type": "image_slot",
+          "slotIndex": 14,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1N4xQKbGoG4BDdU8coIqmErW5MOx2mZHT"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_15",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 2710,
+      "y": 511,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_15",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_15",
+          "type": "image_slot",
+          "slotIndex": 15,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1Ni9M8Pay0YPCcO53spq_dghUSxjyFjOH"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_17",
+      "type": "text",
+      "content": "16. Chasing waterfalls",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2730,
+      "y": 852,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_18",
+      "type": "text",
+      "content": "15. Stopped to notice",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2235,
+      "y": 852,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_16",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 2215,
+      "y": 917,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_16",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_16",
+          "type": "image_slot",
+          "slotIndex": 16,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1wGwmodUfGELarE7UL_MpE716ziyiBY_4"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_17",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 2710,
+      "y": 917,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_17",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_17",
+          "type": "image_slot",
+          "slotIndex": 17,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1S70k1hDMgjvnuHhrmVk9AUd6zMGXNBSh"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_19",
+      "type": "text",
+      "content": "18. Wish I was here",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2730,
+      "y": 1258,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_20",
+      "type": "text",
+      "content": "17. Found in nature",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2235,
+      "y": 1258,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "shape",
+      "type": "shape",
+      "shape": "rect",
+      "fill": "#000000",
+      "strokeWidth": 0,
+      "cornerRadius": 0,
+      "x": 3240,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_18",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 3295,
+      "y": 112,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_18",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_18",
+          "type": "image_slot",
+          "slotIndex": 18,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1rXO5nNgMbW6sJc1dKhKBy2YNJtQPfmkP"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_19",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 3790,
+      "y": 112,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_19",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_19",
+          "type": "image_slot",
+          "slotIndex": 19,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:15iBrVmfIqg2px1kM9kTkkazf4xOAtO_4"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_21",
+      "type": "text",
+      "content": "Little by little",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 32,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3315,
+      "y": 49,
+      "w": 600,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_22",
+      "type": "text",
+      "content": "19. Just wandering",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3315,
+      "y": 453,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_23",
+      "type": "text",
+      "content": "20. Pumpkin everything",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3810,
+      "y": 453,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_20",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 3295,
+      "y": 518,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_20",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_20",
+          "type": "image_slot",
+          "slotIndex": 20,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1G5CKgvbCa_vxKE6HLOZCAUSUI7uw6ze_"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_21",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 3790,
+      "y": 518,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_21",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_21",
+          "type": "image_slot",
+          "slotIndex": 21,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:18UfjgYuxacqAok0tOAs3tnslSkao_QW1"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_24",
+      "type": "text",
+      "content": "22. Look up, always",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3810,
+      "y": 859,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_25",
+      "type": "text",
+      "content": "21. Caught relaxing",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3315,
+      "y": 859,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_22",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 3295,
+      "y": 924,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_22",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_22",
+          "type": "image_slot",
+          "slotIndex": 22,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1N3ASnewOJ1OcztKPq2B_7gTPEfNpENTz"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_filled_landscape_copy_23",
+      "type": "group",
+      "name": "Frame · Frame_stamp_filled_landscape.webp",
+      "x": 3790,
+      "y": 924,
+      "w": 475,
+      "h": 356,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_filled_landscape_png_copy_23",
+          "type": "image",
+          "name": "Frame_stamp_filled_landscape.webp",
+          "asset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "frame_frame_stamp_filled_landscape_slot0_copy_23",
+          "type": "image_slot",
+          "slotIndex": 23,
+          "x": 0,
+          "y": 0,
+          "w": 475.2558655778789,
+          "h": 356.4418991834091,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1WMl8A1LZGqJlQYO9c74iUoMX-BF4AVKu",
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1FAa15UgGxqkSQy8grmEz-PVcB-HrgPTy"
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_26",
+      "type": "text",
+      "content": "24. Nature's little surprise",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3810,
+      "y": 1265,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_27",
+      "type": "text",
+      "content": "23. Sky was showing off",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3315,
+      "y": 1265,
+      "w": 431,
+      "h": 65,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-01T13:26:45.389Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

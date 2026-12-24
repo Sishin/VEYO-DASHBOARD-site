@@ -1,0 +1,149 @@
+{
+  "id": "tpl_untitled_template_81",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "By the Seaside",
+    "tags": [
+      "story",
+      "minimal"
+    ],
+    "premium": false,
+    "category": "Travel"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot_2",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1smqXhLLyYMGbmv0vwonucmrnjOb4jkcK"
+    },
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 85,
+      "y": 132,
+      "w": 911,
+      "h": 1657,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1k37MIpNm06tY1KczdM7ptHtn4fb5CxZr",
+      "prefilled": true
+    },
+    {
+      "id": "image_slot_3",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 259,
+      "y": 198,
+      "w": 562,
+      "h": 494,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:15VR-u_7T7BOSlMMtpV0JUqL8NvXuxeQy",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0.046897662406410634,
+        "offsetY": 0,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_3_copy",
+      "type": "image_slot",
+      "slotIndex": 3,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 259,
+      "y": 714,
+      "w": 562,
+      "h": 494,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1l9kxk_Hj7QU0mt01qh8SEU9OF1cEJUIb"
+    },
+    {
+      "id": "image_slot_3_copy_2",
+      "type": "image_slot",
+      "slotIndex": 4,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 259,
+      "y": 1230,
+      "w": 562,
+      "h": 494,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1oR4QMX2P3hGslkEUSB5yP0XzAM0TmReI",
+      "sampleTransform": {
+        "scale": 1.22,
+        "offsetX": 0.013399332116117353,
+        "offsetY": -0.0838407602650178,
+        "rotation": 0
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-01T13:21:37.925Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

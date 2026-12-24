@@ -1,0 +1,438 @@
+{
+  "id": "tpl_untitled_template_72",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Beach stamp",
+    "tags": [
+      "travel",
+      "story"
+    ],
+    "premium": false,
+    "category": "Travel"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1auvZTY-X97Y25yd0fCJQeb5NsvNTwiTU"
+    },
+    {
+      "id": "frame_frame_stamp_thin_portrait_white_copy",
+      "type": "group",
+      "name": "Frame · Frame_stamp_thin_portrait_white.png",
+      "x": 123,
+      "y": 688,
+      "w": 410,
+      "h": 544,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_slot0_copy",
+          "type": "image_slot",
+          "slotIndex": 3,
+          "x": 48.178860797271284,
+          "y": 56.83599984678097,
+          "w": 312.7861978322847,
+          "h": 431.3513630755695,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1ZlWMxYQXkFil1LFWB_AC73fB5u80641q",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.1540312876052948,
+            "y": -0.13176265270506107,
+            "w": 1.3068592057761732,
+            "h": 1.2635253054101223
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1W2kMJZdcUF8QrC1sty-Fwydt-HSEA1VI"
+        },
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_png_copy",
+          "type": "image",
+          "name": "Frame_stamp_thin_portrait_white.png",
+          "asset": "drive:1ZlWMxYQXkFil1LFWB_AC73fB5u80641q",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 408.76752207684865,
+          "h": 545.0233627691315,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_thin_portrait_white_copy_2",
+      "type": "group",
+      "name": "Frame · Frame_stamp_thin_portrait_white.png",
+      "x": 547,
+      "y": 688,
+      "w": 410,
+      "h": 544,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_slot0_copy_2",
+          "type": "image_slot",
+          "slotIndex": 4,
+          "x": 48.178860797271284,
+          "y": 56.83599984678097,
+          "w": 312.7861978322847,
+          "h": 431.3513630755695,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1ZlWMxYQXkFil1LFWB_AC73fB5u80641q",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.1540312876052948,
+            "y": -0.13176265270506107,
+            "w": 1.3068592057761732,
+            "h": 1.2635253054101223
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1mrqLuV0uq84HuxkmMwUYqBopVGxs371-"
+        },
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_png_copy_2",
+          "type": "image",
+          "name": "Frame_stamp_thin_portrait_white.png",
+          "asset": "drive:1ZlWMxYQXkFil1LFWB_AC73fB5u80641q",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 408.76752207684865,
+          "h": 545.0233627691315,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_thin_portrait_white_copy_4",
+      "type": "group",
+      "name": "Frame · Frame_stamp_thin_portrait_white.png",
+      "x": 123,
+      "y": 1233,
+      "w": 410,
+      "h": 544,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_slot0_copy_4",
+          "type": "image_slot",
+          "slotIndex": 5,
+          "x": 48.178860797271284,
+          "y": 56.83599984678097,
+          "w": 312.7861978322847,
+          "h": 431.3513630755695,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1ZlWMxYQXkFil1LFWB_AC73fB5u80641q",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.1540312876052948,
+            "y": -0.13176265270506107,
+            "w": 1.3068592057761732,
+            "h": 1.2635253054101223
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1J0rduhlllTRfgu34Hu8aKDclmXwHsBwr"
+        },
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_png_copy_4",
+          "type": "image",
+          "name": "Frame_stamp_thin_portrait_white.png",
+          "asset": "drive:1ZlWMxYQXkFil1LFWB_AC73fB5u80641q",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 408.76752207684865,
+          "h": 545.0233627691315,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_thin_portrait_white_copy_5",
+      "type": "group",
+      "name": "Frame · Frame_stamp_thin_portrait_white.png",
+      "x": 547,
+      "y": 1233,
+      "w": 410,
+      "h": 544,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_slot0_copy_5",
+          "type": "image_slot",
+          "slotIndex": 6,
+          "x": 48.178860797271284,
+          "y": 56.83599984678097,
+          "w": 312.7861978322847,
+          "h": 431.3513630755695,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1ZlWMxYQXkFil1LFWB_AC73fB5u80641q",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.1540312876052948,
+            "y": -0.13176265270506107,
+            "w": 1.3068592057761732,
+            "h": 1.2635253054101223
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1siz04MR7h1JF2Orv_g9JwwV8lnGVGobR"
+        },
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_png_copy_5",
+          "type": "image",
+          "name": "Frame_stamp_thin_portrait_white.png",
+          "asset": "drive:1ZlWMxYQXkFil1LFWB_AC73fB5u80641q",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 408.76752207684865,
+          "h": 545.0233627691315,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_thin_portrait_white_copy_7",
+      "type": "group",
+      "name": "Frame · Frame_stamp_thin_portrait_white.png",
+      "x": 123,
+      "y": 144,
+      "w": 410,
+      "h": 544,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_slot0_copy_7",
+          "type": "image_slot",
+          "slotIndex": 0,
+          "x": 48.178860797271284,
+          "y": 56.83599984678097,
+          "w": 312.7861978322847,
+          "h": 431.3513630755695,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1ZlWMxYQXkFil1LFWB_AC73fB5u80641q",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.1540312876052948,
+            "y": -0.13176265270506107,
+            "w": 1.3068592057761732,
+            "h": 1.2635253054101223
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1amXQ3xPCqb9ogZ_J7wQ6MiVtEAX0Ib3T"
+        },
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_png_copy_7",
+          "type": "image",
+          "name": "Frame_stamp_thin_portrait_white.png",
+          "asset": "drive:1ZlWMxYQXkFil1LFWB_AC73fB5u80641q",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 408.76752207684865,
+          "h": 545.0233627691315,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_thin_portrait_white_copy_8",
+      "type": "group",
+      "name": "Frame · Frame_stamp_thin_portrait_white.png",
+      "x": 547,
+      "y": 144,
+      "w": 410,
+      "h": 544,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_slot0_copy_8",
+          "type": "image_slot",
+          "slotIndex": 1,
+          "x": 48.178860797271284,
+          "y": 56.83599984678097,
+          "w": 312.7861978322847,
+          "h": 431.3513630755695,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1ZlWMxYQXkFil1LFWB_AC73fB5u80641q",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.1540312876052948,
+            "y": -0.13176265270506107,
+            "w": 1.3068592057761732,
+            "h": 1.2635253054101223
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1KUY5D1TmFuzxEcExEnlFwdjD203HZWJI"
+        },
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_png_copy_8",
+          "type": "image",
+          "name": "Frame_stamp_thin_portrait_white.png",
+          "asset": "drive:1ZlWMxYQXkFil1LFWB_AC73fB5u80641q",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 408.76752207684865,
+          "h": 545.0233627691315,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-01T13:28:14.671Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

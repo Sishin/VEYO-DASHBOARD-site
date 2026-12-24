@@ -1,0 +1,470 @@
+{
+  "id": "tpl_goodbye_2026",
+  "schemaVersion": 1,
+  "status": "draft",
+  "meta": {
+    "name": "Goodbye 2026",
+    "tags": [],
+    "premium": false,
+    "category": ""
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#000000"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "still_1",
+      "type": "image_slot",
+      "name": "Photo 1",
+      "slotIndex": 0,
+      "x": 60,
+      "y": 60,
+      "w": 460,
+      "h": 307,
+      "fit": "cover",
+      "sampleAsset": "drive:1uBAp4hHxSK2SyOVl5NSnSl0qL_Zd0_1z"
+    },
+    {
+      "id": "still_2",
+      "type": "image_slot",
+      "name": "Photo 2",
+      "slotIndex": 1,
+      "x": 560,
+      "y": 234,
+      "w": 460,
+      "h": 307,
+      "fit": "cover",
+      "sampleAsset": "drive:1DCoNSHKEsBqazIJGyhet0Ch5ClXGyDRB"
+    },
+    {
+      "id": "still_3",
+      "type": "image_slot",
+      "name": "Photo 3",
+      "slotIndex": 2,
+      "x": 60,
+      "y": 407,
+      "w": 460,
+      "h": 307,
+      "fit": "cover",
+      "sampleAsset": "drive:1t7hNSsqpyU-2TqPextJgID44x-d148gi"
+    },
+    {
+      "id": "still_4",
+      "type": "image_slot",
+      "name": "Photo 4",
+      "slotIndex": 3,
+      "x": 560,
+      "y": 581,
+      "w": 460,
+      "h": 307,
+      "fit": "cover",
+      "sampleAsset": "drive:1A1OjtigL8HKsywzTT8TzAgQdvVbEHMyv"
+    },
+    {
+      "id": "still_5",
+      "type": "image_slot",
+      "name": "Photo 5",
+      "slotIndex": 4,
+      "x": 60,
+      "y": 754,
+      "w": 460,
+      "h": 307,
+      "fit": "cover",
+      "sampleAsset": "drive:1BUcm25mao-_UIu4xqws9MrtMnK_ACh1C"
+    },
+    {
+      "id": "still_6",
+      "type": "image_slot",
+      "name": "Photo 6",
+      "slotIndex": 5,
+      "x": 560,
+      "y": 928,
+      "w": 460,
+      "h": 307,
+      "fit": "cover",
+      "sampleAsset": "drive:1aQSZvWOFPk474S3Tn3DaSEnOw3YBbPWx"
+    },
+    {
+      "id": "still_7",
+      "type": "image_slot",
+      "name": "Photo 7",
+      "slotIndex": 6,
+      "x": 60,
+      "y": 1101,
+      "w": 460,
+      "h": 307,
+      "fit": "cover",
+      "sampleAsset": "drive:1l-DcwsuzWW2-MvntRojasDZlQWJOJfWX"
+    },
+    {
+      "id": "still_8",
+      "type": "image_slot",
+      "name": "Photo 8",
+      "slotIndex": 7,
+      "x": 560,
+      "y": 1275,
+      "w": 460,
+      "h": 307,
+      "fit": "cover",
+      "sampleAsset": "drive:1Vk77QpIjAT_DqdJp3h_AcSrVixdBeYhB"
+    },
+    {
+      "id": "goodbye",
+      "type": "text",
+      "name": "Goodbye line",
+      "x": 54,
+      "y": 605,
+      "w": 972,
+      "h": 138,
+      "content": "goodbye 2026",
+      "editable": true,
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 700,
+        "fontSize": 120,
+        "lineHeight": 1.1,
+        "letterSpacing": -2.4,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "hello",
+      "type": "text",
+      "name": "Hello line",
+      "x": 54,
+      "y": 605,
+      "w": 972,
+      "h": 138,
+      "content": "hello 2027",
+      "editable": true,
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 700,
+        "fontSize": 120,
+        "lineHeight": 1.1,
+        "letterSpacing": -2.4,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle"
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 12000,
+    "tracks": [
+      {
+        "layerId": "still_1",
+        "property": "y",
+        "keyframes": [
+          {
+            "t": 0,
+            "value": 1400,
+            "easing": "linear"
+          },
+          {
+            "t": 8500,
+            "value": -1640,
+            "easing": "linear"
+          },
+          {
+            "t": 12000,
+            "value": -1640,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "layerId": "still_2",
+        "property": "y",
+        "keyframes": [
+          {
+            "t": 0,
+            "value": 1400,
+            "easing": "linear"
+          },
+          {
+            "t": 8500,
+            "value": -1640,
+            "easing": "linear"
+          },
+          {
+            "t": 12000,
+            "value": -1640,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "layerId": "still_3",
+        "property": "y",
+        "keyframes": [
+          {
+            "t": 0,
+            "value": 1400,
+            "easing": "linear"
+          },
+          {
+            "t": 8500,
+            "value": -1640,
+            "easing": "linear"
+          },
+          {
+            "t": 12000,
+            "value": -1640,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "layerId": "still_4",
+        "property": "y",
+        "keyframes": [
+          {
+            "t": 0,
+            "value": 1400,
+            "easing": "linear"
+          },
+          {
+            "t": 8500,
+            "value": -1640,
+            "easing": "linear"
+          },
+          {
+            "t": 12000,
+            "value": -1640,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "layerId": "still_5",
+        "property": "y",
+        "keyframes": [
+          {
+            "t": 0,
+            "value": 1400,
+            "easing": "linear"
+          },
+          {
+            "t": 8500,
+            "value": -1640,
+            "easing": "linear"
+          },
+          {
+            "t": 12000,
+            "value": -1640,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "layerId": "still_6",
+        "property": "y",
+        "keyframes": [
+          {
+            "t": 0,
+            "value": 1400,
+            "easing": "linear"
+          },
+          {
+            "t": 8500,
+            "value": -1640,
+            "easing": "linear"
+          },
+          {
+            "t": 12000,
+            "value": -1640,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "layerId": "still_7",
+        "property": "y",
+        "keyframes": [
+          {
+            "t": 0,
+            "value": 1400,
+            "easing": "linear"
+          },
+          {
+            "t": 8500,
+            "value": -1640,
+            "easing": "linear"
+          },
+          {
+            "t": 12000,
+            "value": -1640,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "layerId": "still_8",
+        "property": "y",
+        "keyframes": [
+          {
+            "t": 0,
+            "value": 1400,
+            "easing": "linear"
+          },
+          {
+            "t": 8500,
+            "value": -1640,
+            "easing": "linear"
+          },
+          {
+            "t": 12000,
+            "value": -1640,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "layerId": "goodbye",
+        "property": "opacity",
+        "keyframes": [
+          {
+            "t": 0,
+            "value": 0,
+            "easing": "hold"
+          },
+          {
+            "t": 7600,
+            "value": 0,
+            "easing": "easeOut"
+          },
+          {
+            "t": 8600,
+            "value": 1,
+            "easing": "hold"
+          },
+          {
+            "t": 9800,
+            "value": 1,
+            "easing": "easeIn"
+          },
+          {
+            "t": 10300,
+            "value": 0,
+            "easing": "linear"
+          },
+          {
+            "t": 12000,
+            "value": 0,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "layerId": "goodbye",
+        "property": "y",
+        "keyframes": [
+          {
+            "t": 0,
+            "value": 30,
+            "easing": "hold"
+          },
+          {
+            "t": 7600,
+            "value": 30,
+            "easing": "easeOut"
+          },
+          {
+            "t": 8600,
+            "value": 0,
+            "easing": "hold"
+          },
+          {
+            "t": 9800,
+            "value": 0,
+            "easing": "easeIn"
+          },
+          {
+            "t": 10300,
+            "value": -30,
+            "easing": "linear"
+          },
+          {
+            "t": 12000,
+            "value": -30,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "layerId": "hello",
+        "property": "opacity",
+        "keyframes": [
+          {
+            "t": 0,
+            "value": 0,
+            "easing": "hold"
+          },
+          {
+            "t": 10100,
+            "value": 0,
+            "easing": "easeOut"
+          },
+          {
+            "t": 10800,
+            "value": 1,
+            "easing": "linear"
+          },
+          {
+            "t": 12000,
+            "value": 1,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "layerId": "hello",
+        "property": "scale",
+        "keyframes": [
+          {
+            "t": 0,
+            "value": 0.9,
+            "easing": "hold"
+          },
+          {
+            "t": 10100,
+            "value": 0.9,
+            "easing": "easeOut"
+          },
+          {
+            "t": 11000,
+            "value": 1,
+            "easing": "linear"
+          },
+          {
+            "t": 12000,
+            "value": 1,
+            "easing": "linear"
+          }
+        ]
+      }
+    ]
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-22T11:44:08.223Z",
+  "updatedBy": "sishin.santhosh@gmail.com",
+  "kind": "video"
+}

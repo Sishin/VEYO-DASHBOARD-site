@@ -1,0 +1,415 @@
+{
+  "id": "tpl_untitled_template_71",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Diwali ki masti",
+    "tags": [
+      "diwali",
+      "festive",
+      "post",
+      "portrait"
+    ],
+    "premium": false,
+    "category": "Diwali"
+  },
+  "canvas": {
+    "frameCount": 5,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:10kc046rU-liujxejt8U7Vs2bIX71Kzlb",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.1,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "Diwali",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Chewy",
+        "fontWeight": 900,
+        "fontStyle": "normal",
+        "fontSize": 300,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#F2FF3D",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 180
+      },
+      "x": 240,
+      "y": 333,
+      "w": 600,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "Ki Masti",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Chewy",
+        "fontWeight": 900,
+        "fontStyle": "normal",
+        "fontSize": 90,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 233,
+      "y": 384,
+      "w": 600,
+      "h": 120,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1080,
+      "y": 0,
+      "w": 1080,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:18QK1mnBI12nY04i0ggBst_N-r9E96GH6"
+    },
+    {
+      "id": "image_slot_copy_2",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1080,
+      "y": 675,
+      "w": 1080,
+      "h": 675,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1zX7-HaSPA53ELsrpKar9oTzt-EX39XBc"
+    },
+    {
+      "id": "diwali_text_diwali_vibes",
+      "type": "lottie",
+      "name": "diwali_text_diwali_vibes.json",
+      "asset": "drive:199vVeevLFc9Ei8Jc-_gtzo5YG_VVXp9K",
+      "loop": true,
+      "x": 1440,
+      "y": 572,
+      "w": 360,
+      "h": 206,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy_7",
+      "type": "image_slot",
+      "slotIndex": 4,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2160,
+      "y": 448,
+      "w": 1080,
+      "h": 451,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:11Wbx12_EFMoJOo0zxVj1qSDGMjgHYHF9",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.27226641376337174,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy_8",
+      "type": "image_slot",
+      "slotIndex": 3,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2160,
+      "y": 0,
+      "w": 1080,
+      "h": 451,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1YFy6lvRrgr-Cl1vt99NApK_i28kaEKjJ",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": -0.3,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "text_copy_3",
+      "type": "text",
+      "content": "What a\nVibe",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 900,
+        "fontStyle": "normal",
+        "fontSize": 30,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2200,
+      "y": 32,
+      "w": 202,
+      "h": 89,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy_10",
+      "type": "image_slot",
+      "slotIndex": 6,
+      "allowUserTransform": true,
+      "allowVideo": true,
+      "x": 3240,
+      "y": -7,
+      "w": 1080,
+      "h": 1357,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1lz44C8scatUZnGE1zRHCOE3k5MzCLFAg",
+      "sampleTransform": {
+        "scale": 1.51,
+        "offsetX": 0.11982792710537322,
+        "offsetY": -0.24697825687610397,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "shape",
+      "type": "shape",
+      "shape": "rect",
+      "fill": "#002565",
+      "strokeWidth": 0,
+      "cornerRadius": 0,
+      "x": 4320,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "diwali_rocket_launch",
+      "type": "lottie",
+      "name": "diwali_rocket_launch.json",
+      "asset": "drive:1c52qDLURKVCjCvgUp8NV6qD8P3tATkYH",
+      "loop": true,
+      "x": 4681,
+      "y": 407,
+      "w": 358,
+      "h": 223,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_4",
+      "type": "text",
+      "content": "Phir Milenge\nAgli Diwali",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Chewy",
+        "fontWeight": 900,
+        "fontStyle": "normal",
+        "fontSize": 50,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 4560,
+      "y": 647,
+      "w": 600,
+      "h": 131,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "diwali_lantern_swing",
+      "type": "lottie",
+      "name": "diwali_lantern_swing.json",
+      "asset": "drive:1ZOri04-Xz36iUjjPwdc4itkj0PZ3ikGI",
+      "loop": true,
+      "x": 507,
+      "y": 685,
+      "w": 200,
+      "h": 114,
+      "rotation": 11.83,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "diwali_text_happy_deepavali",
+      "type": "lottie",
+      "name": "diwali_text_happy_deepavali.json",
+      "asset": "drive:1ZqbCGlB74ZBrNdrbb-Q2o60L1ZhdbnYI",
+      "loop": true,
+      "x": 2880,
+      "y": 345,
+      "w": 360,
+      "h": 206,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy_9",
+      "type": "image_slot",
+      "slotIndex": 5,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2160,
+      "y": 899,
+      "w": 1080,
+      "h": 451,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:19qiuTEdcAp6WH-fOvmfNWsHNTEZf1cpV"
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-01T13:25:57.242Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

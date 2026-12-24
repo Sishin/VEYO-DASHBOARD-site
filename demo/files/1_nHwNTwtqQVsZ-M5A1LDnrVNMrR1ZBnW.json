@@ -1,0 +1,1018 @@
+{
+  "id": "tpl_family_photo_tree",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Family photo tree",
+    "tags": [
+      "christmas",
+      "story",
+      "family",
+      "polaroid",
+      "tree"
+    ],
+    "premium": false,
+    "category": "Christmas"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#063B2E"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_1",
+      "x": 18,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_2",
+      "x": 90,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_3",
+      "x": 162,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_4",
+      "x": 234,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_5",
+      "x": 306,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_6",
+      "x": 378,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_7",
+      "x": 450,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_8",
+      "x": 522,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_9",
+      "x": 594,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_10",
+      "x": 666,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_11",
+      "x": 738,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_12",
+      "x": 810,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_13",
+      "x": 882,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_14",
+      "x": 954,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "stripe_15",
+      "x": 1026,
+      "y": 0,
+      "w": 36,
+      "h": 1920,
+      "fill": "#094236"
+    },
+    {
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 423,
+      "y": 378,
+      "w": 232,
+      "h": 297,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": false,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 32.381625441696116,
+          "y": 58.6148409893993,
+          "w": 167.44169611307422,
+          "h": 150.63604240282686,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.3891156462585034,
+            "w": 1.3855569155446756,
+            "h": 1.9716396903589022
+          },
+          "sampleAsset": "drive:1cXCKCKEzR6KyL1t3z3XIjBZRu_i6UP_G",
+          "id": "image_slot_2",
+          "slotIndex": 0
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "x": 0,
+          "y": 0,
+          "w": 232,
+          "h": 297,
+          "id": "image_3"
+        }
+      ],
+      "id": "group_1"
+    },
+    {
+      "rotation": 7,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 301,
+      "y": 598,
+      "w": 232,
+      "h": 297,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": false,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 32.381625441696116,
+          "y": 58.6148409893993,
+          "w": 167.44169611307422,
+          "h": 150.63604240282686,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.3891156462585034,
+            "w": 1.3855569155446756,
+            "h": 1.9716396903589022
+          },
+          "sampleAsset": "drive:1Okp6_raYJEhnZ_LIg8SH1ggSymjjmIBd",
+          "id": "image_slot_5",
+          "slotIndex": 1
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "x": 0,
+          "y": 0,
+          "w": 232,
+          "h": 297,
+          "id": "image_6"
+        }
+      ],
+      "id": "group_4"
+    },
+    {
+      "rotation": -5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 545,
+      "y": 588,
+      "w": 232,
+      "h": 297,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": false,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 32.381625441696116,
+          "y": 58.6148409893993,
+          "w": 167.44169611307422,
+          "h": 150.63604240282686,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.3891156462585034,
+            "w": 1.3855569155446756,
+            "h": 1.9716396903589022
+          },
+          "sampleAsset": "drive:1hFCbsC_HFA4URNiT0oqKoL7jznVv6eT5",
+          "id": "image_slot_8",
+          "slotIndex": 2
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "x": 0,
+          "y": 0,
+          "w": 232,
+          "h": 297,
+          "id": "image_9"
+        }
+      ],
+      "id": "group_7"
+    },
+    {
+      "rotation": -1,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 179,
+      "y": 826,
+      "w": 232,
+      "h": 297,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": false,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 32.381625441696116,
+          "y": 58.6148409893993,
+          "w": 167.44169611307422,
+          "h": 150.63604240282686,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.3891156462585034,
+            "w": 1.3855569155446756,
+            "h": 1.9716396903589022
+          },
+          "sampleAsset": "drive:1Tma5VlIJ77MAnEn03an6uReeNAxglKxK",
+          "id": "image_slot_11",
+          "slotIndex": 3
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "x": 0,
+          "y": 0,
+          "w": 232,
+          "h": 297,
+          "id": "image_12"
+        }
+      ],
+      "id": "group_10"
+    },
+    {
+      "rotation": -9,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 423,
+      "y": 813,
+      "w": 232,
+      "h": 297,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": false,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 32.381625441696116,
+          "y": 58.6148409893993,
+          "w": 167.44169611307422,
+          "h": 150.63604240282686,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.3891156462585034,
+            "w": 1.3855569155446756,
+            "h": 1.9716396903589022
+          },
+          "sampleAsset": "drive:1MGE3AuMHswERidg3HWHtrp38RG9BEh28",
+          "id": "image_slot_14",
+          "slotIndex": 4
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "x": 0,
+          "y": 0,
+          "w": 232,
+          "h": 297,
+          "id": "image_15"
+        }
+      ],
+      "id": "group_13"
+    },
+    {
+      "rotation": 2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 667,
+      "y": 823,
+      "w": 232,
+      "h": 297,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": false,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 32.381625441696116,
+          "y": 58.6148409893993,
+          "w": 167.44169611307422,
+          "h": 150.63604240282686,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.3891156462585034,
+            "w": 1.3855569155446756,
+            "h": 1.9716396903589022
+          },
+          "sampleAsset": "drive:1cHAgMz5fw69Lis4T_nCcMp9akpqr_n_z",
+          "id": "image_slot_17",
+          "slotIndex": 5
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "x": 0,
+          "y": 0,
+          "w": 232,
+          "h": 297,
+          "id": "image_18"
+        }
+      ],
+      "id": "group_16"
+    },
+    {
+      "rotation": 6,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 73,
+      "y": 1058,
+      "w": 232,
+      "h": 297,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": false,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 32.381625441696116,
+          "y": 58.6148409893993,
+          "w": 167.44169611307422,
+          "h": 150.63604240282686,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.3891156462585034,
+            "w": 1.3855569155446756,
+            "h": 1.9716396903589022
+          },
+          "sampleAsset": "drive:1U1TOIMCclRRKYPVTPKDEGPWae3pUqc6X",
+          "id": "image_slot_20",
+          "slotIndex": 6
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "x": 0,
+          "y": 0,
+          "w": 232,
+          "h": 297,
+          "id": "image_21"
+        }
+      ],
+      "id": "group_19"
+    },
+    {
+      "rotation": -2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 308,
+      "y": 1068,
+      "w": 232,
+      "h": 297,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": false,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 32.381625441696116,
+          "y": 58.6148409893993,
+          "w": 167.44169611307422,
+          "h": 150.63604240282686,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.3891156462585034,
+            "w": 1.3855569155446756,
+            "h": 1.9716396903589022
+          },
+          "sampleAsset": "drive:1DjjAITs_IAbln_Ivle_elawNlpUu_LjA",
+          "id": "image_slot_23",
+          "slotIndex": 7
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "x": 0,
+          "y": 0,
+          "w": 232,
+          "h": 297,
+          "id": "image_24"
+        }
+      ],
+      "id": "group_22"
+    },
+    {
+      "rotation": 8,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 538,
+      "y": 1058,
+      "w": 232,
+      "h": 297,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": false,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 32.381625441696116,
+          "y": 58.6148409893993,
+          "w": 167.44169611307422,
+          "h": 150.63604240282686,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.3891156462585034,
+            "w": 1.3855569155446756,
+            "h": 1.9716396903589022
+          },
+          "sampleAsset": "drive:1BqCa09DV_eu7iSXkT0_xtfbPsLOjSNpR",
+          "id": "image_slot_26",
+          "slotIndex": 8
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "x": 0,
+          "y": 0,
+          "w": 232,
+          "h": 297,
+          "id": "image_27"
+        }
+      ],
+      "id": "group_25"
+    },
+    {
+      "rotation": -7,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_instant_square.webp",
+      "x": 773,
+      "y": 1060,
+      "w": 232,
+      "h": 297,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": false,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 32.381625441696116,
+          "y": 58.6148409893993,
+          "w": 167.44169611307422,
+          "h": 150.63604240282686,
+          "maskAsset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.193390452876377,
+            "y": -0.3891156462585034,
+            "w": 1.3855569155446756,
+            "h": 1.9716396903589022
+          },
+          "sampleAsset": "drive:1pgvHRooHEJOO5IzaBCUCJ_W3mPB8xR6c",
+          "id": "image_slot_29",
+          "slotIndex": 9
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_instant_square.webp",
+          "asset": "drive:1sjDifYewMaIDWDMw7THB4htpQjpa2P6j",
+          "x": 0,
+          "y": 0,
+          "w": 232,
+          "h": 297,
+          "id": "image_30"
+        }
+      ],
+      "id": "group_28"
+    },
+    {
+      "fit": "contain",
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image",
+      "id": "star",
+      "x": 391,
+      "y": 209,
+      "w": 283,
+      "h": 162,
+      "asset": "drive:1m_eXNmFAiybbDU6rGqIMz3LgxPRA7uTo"
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 100,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "title",
+      "x": 59,
+      "y": 1387,
+      "w": 960,
+      "h": 210,
+      "content": "Merry Christmas",
+      "style": {
+        "fontFamily": "Allison",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 170,
+        "lineHeight": 1,
+        "letterSpacing": 0,
+        "color": "#F7F2E7",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 16,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "line",
+      "x": 189,
+      "y": 1602,
+      "w": 700,
+      "h": 110,
+      "content": "from our home\nto yours",
+      "style": {
+        "fontFamily": "Inter 18pt",
+        "fontWeight": 600,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.4,
+        "letterSpacing": 7,
+        "color": "#F7F2E7",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "uppercase"
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-22T11:41:24.077Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

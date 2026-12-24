@@ -1,0 +1,810 @@
+{
+  "id": "tpl_merry_little_moments",
+  "schemaVersion": 1,
+  "status": "draft",
+  "meta": {
+    "name": "Merry little moments",
+    "tags": [
+      "christmas",
+      "holidays",
+      "family",
+      "festive",
+      "december"
+    ],
+    "premium": false,
+    "category": "Christmas"
+  },
+  "canvas": {
+    "frameCount": 5,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#F6EEDF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "bg_1",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "fill": "#F6EEDF"
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": true,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "slot_hero",
+      "x": 170,
+      "y": 440,
+      "w": 740,
+      "h": 840,
+      "cornerRadius": [
+        370,
+        370,
+        16,
+        16
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 14,
+      "sampleAsset": "drive:1zJPQXGK73NPQaUTyUQux9a8iqX0KpqXy",
+      "slotIndex": 0
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 80,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "title",
+      "x": 80,
+      "y": 80,
+      "w": 920,
+      "h": 320,
+      "content": "Merry little\nmoments",
+      "style": {
+        "fontFamily": "PinyonScript",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 160,
+        "lineHeight": 0.95,
+        "letterSpacing": 0,
+        "color": "#9B1C1F",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "fit": "contain",
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image",
+      "id": "bow",
+      "x": 415,
+      "y": 375,
+      "w": 250,
+      "h": 257,
+      "asset": "drive:1pT7IE_I_QpnuNST20YZEnzjUif9h9QQX"
+    },
+    {
+      "fit": "contain",
+      "rotation": -10,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image",
+      "id": "mistletoe",
+      "x": 5,
+      "y": 1116.4285714285713,
+      "w": 380,
+      "h": 217,
+      "asset": "drive:1eJ9o_EOHnWNsmJ-o2waSh5iM-FSJ3mqN"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "bg_2",
+      "x": 1080,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "fill": "#1E3A2C"
+    },
+    {
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_instant_portrait.webp",
+      "x": 1150,
+      "y": 80,
+      "w": 590,
+      "h": 787,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": true,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 78.23204419889503,
+          "y": 95.61694290976058,
+          "w": 434.07918968692445,
+          "h": 522.633517495396,
+          "maskAsset": "drive:103Ml3wWf4bsvz-AV68vUpjwjdWivLAOm",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.18022528160200252,
+            "y": -0.18295218295218293,
+            "w": 1.3591989987484356,
+            "h": 1.505835300750555
+          },
+          "sampleAsset": "drive:1lQA6FxpGcexgCJQlliSja0iGOUB-ILZn",
+          "id": "image_slot_2",
+          "slotIndex": 1
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_instant_portrait.webp",
+          "asset": "drive:103Ml3wWf4bsvz-AV68vUpjwjdWivLAOm",
+          "x": 0,
+          "y": 0,
+          "w": 590,
+          "h": 787,
+          "id": "image_3"
+        }
+      ],
+      "id": "group_1"
+    },
+    {
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_instant_portrait.webp",
+      "x": 1555,
+      "y": 500,
+      "w": 530,
+      "h": 707,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": true,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 70.27624309392264,
+          "y": 85.89318600368324,
+          "w": 389.9355432780847,
+          "h": 469.48434622467767,
+          "maskAsset": "drive:103Ml3wWf4bsvz-AV68vUpjwjdWivLAOm",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.1802252816020025,
+            "y": -0.18295218295218296,
+            "w": 1.3591989987484356,
+            "h": 1.5059075040207117
+          },
+          "sampleAsset": "drive:1tIiNyGlhaiDvHfy-8QdZPyBh1tfmjQku",
+          "id": "image_slot_5",
+          "slotIndex": 2
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_instant_portrait.webp",
+          "asset": "drive:103Ml3wWf4bsvz-AV68vUpjwjdWivLAOm",
+          "x": 0,
+          "y": 0,
+          "w": 530,
+          "h": 707,
+          "id": "image_6"
+        }
+      ],
+      "id": "group_4"
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 26,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "caption_cocoa",
+      "x": 1160,
+      "y": 1010,
+      "w": 370,
+      "h": 220,
+      "content": "Cocoa first,\npresents later",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 600,
+        "fontStyle": "normal",
+        "fontSize": 52,
+        "lineHeight": 1.25,
+        "letterSpacing": 0,
+        "color": "#F6EEDF",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "fit": "contain",
+      "rotation": 10,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image",
+      "id": "gingerbread",
+      "x": 1690,
+      "y": 174.28571428571428,
+      "w": 440,
+      "h": 251,
+      "asset": "drive:111iK5d37KsP8QMtscmXFoVlazbJP53ij"
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": true,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "slot_tree",
+      "x": 2160,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "sampleAsset": "drive:1xz8FbXTEQDZjSB2DoC7UA9VrnYsf12FR",
+      "slotIndex": 3
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "inner_line",
+      "x": 2204,
+      "y": 44,
+      "w": 992,
+      "h": 1262,
+      "fill": "transparent",
+      "stroke": "#E3C27A",
+      "strokeWidth": 4
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "card",
+      "x": 2350,
+      "y": 1080,
+      "w": 700,
+      "h": 150,
+      "fill": "#F6EEDF",
+      "cornerRadius": 8
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 41,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "caption_tree",
+      "x": 2380,
+      "y": 1090,
+      "w": 640,
+      "h": 130,
+      "content": "Meet me under the tree",
+      "style": {
+        "fontFamily": "PinyonScript",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 82,
+        "lineHeight": 1,
+        "letterSpacing": 0,
+        "color": "#9B1C1F",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "bg_4",
+      "x": 3240,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "fill": "#F6EEDF"
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "shape",
+      "shape": "rect",
+      "id": "bg_5",
+      "x": 4320,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "fill": "#9B1C1F"
+    },
+    {
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_stamp_portrait_offwhite.webp",
+      "x": 3310,
+      "y": 70,
+      "w": 480,
+      "h": 640,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": true,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 67.62430939226519,
+          "y": 93.70165745856353,
+          "w": 345.6353591160221,
+          "h": 450.3867403314917,
+          "maskAsset": "drive:1-XAUuTwqwPGMOgOfM7klOrQbt6Pe2DDj",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.1956521739130435,
+            "y": -0.20804710500490678,
+            "w": 1.3887468030690537,
+            "h": 1.421000981354269
+          },
+          "sampleAsset": "drive:1xCkr_f4w7FOGR5WKyFhnHMqHe52hWsfu",
+          "id": "image_slot_8",
+          "slotIndex": 4
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_stamp_portrait_offwhite.webp",
+          "asset": "drive:1-XAUuTwqwPGMOgOfM7klOrQbt6Pe2DDj",
+          "x": 0,
+          "y": 0,
+          "w": 480,
+          "h": 640,
+          "id": "image_9"
+        }
+      ],
+      "id": "group_7"
+    },
+    {
+      "rotation": 3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_stamp_portrait_offwhite.webp",
+      "x": 3370,
+      "y": 690,
+      "w": 440,
+      "h": 587,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": true,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 61.988950276243095,
+          "y": 85.89318600368324,
+          "w": 316.83241252302025,
+          "h": 412.8545119705341,
+          "maskAsset": "drive:1-XAUuTwqwPGMOgOfM7klOrQbt6Pe2DDj",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.1956521739130435,
+            "y": -0.20804710500490678,
+            "w": 1.3887468030690537,
+            "h": 1.421808368275493
+          },
+          "sampleAsset": "drive:1rgqxP67tkbmK9X0hfIEb07dNVVadXpYq",
+          "id": "image_slot_11",
+          "slotIndex": 5
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_stamp_portrait_offwhite.webp",
+          "asset": "drive:1-XAUuTwqwPGMOgOfM7klOrQbt6Pe2DDj",
+          "x": 0,
+          "y": 0,
+          "w": 440,
+          "h": 587,
+          "id": "image_12"
+        }
+      ],
+      "id": "group_10"
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 28,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "caption_home",
+      "x": 3850,
+      "y": 130,
+      "w": 410,
+      "h": 260,
+      "content": "The ones who\nfeel like home",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 600,
+        "fontStyle": "normal",
+        "fontSize": 56,
+        "lineHeight": 1.25,
+        "letterSpacing": 0,
+        "color": "#1E3A2C",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "fit": "cover",
+      "allowUserTransform": true,
+      "allowVideo": true,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image_slot",
+      "id": "slot_swipe",
+      "x": 4000,
+      "y": 520,
+      "w": 640,
+      "h": 640,
+      "stroke": "#FFFFFF",
+      "strokeWidth": 14,
+      "sampleAsset": "drive:1CKiu-oDXuRGlcq0OU2BDK0b19rywSF30",
+      "slotIndex": 6
+    },
+    {
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "group",
+      "name": "Frame · Frame_standard_gold_border.webp",
+      "x": 4700,
+      "y": 383,
+      "w": 610,
+      "h": 813,
+      "children": [
+        {
+          "fit": "cover",
+          "allowUserTransform": true,
+          "allowVideo": true,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image_slot",
+          "x": 59.53959484346225,
+          "y": 59.53959484346225,
+          "w": 490.9208103130755,
+          "h": 693.1307550644567,
+          "maskAsset": "drive:1pcnFH1VJzFgie95T-ZhUf9DymnJ-ufoT",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.12128146453089245,
+            "y": -0.08589951377633712,
+            "w": 1.242562929061785,
+            "h": 1.172938863352552
+          },
+          "sampleAsset": "drive:1MPd1wEZoFtSnPHulHQfpQaLqa_6aqZEN",
+          "id": "image_slot_14",
+          "slotIndex": 7
+        },
+        {
+          "fit": "fill",
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "type": "image",
+          "name": "Frame_standard_gold_border.webp",
+          "asset": "drive:1pcnFH1VJzFgie95T-ZhUf9DymnJ-ufoT",
+          "x": 0,
+          "y": 0,
+          "w": 610,
+          "h": 813,
+          "id": "image_15"
+        }
+      ],
+      "id": "group_13"
+    },
+    {
+      "fit": "contain",
+      "rotation": -8,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image",
+      "id": "wreath",
+      "x": 3810,
+      "y": 1025.7142857142858,
+      "w": 400,
+      "h": 229,
+      "asset": "drive:1QDzkiMJpEsj6xzNAoM3wnlg8xGiNvvrm"
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 75,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "closing",
+      "x": 4400,
+      "y": 59,
+      "w": 920,
+      "h": 215,
+      "content": "Merry Christmas",
+      "style": {
+        "fontFamily": "PinyonScript",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 150,
+        "lineHeight": 1,
+        "letterSpacing": 0,
+        "color": "#F6EEDF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "editable": true,
+      "autoFit": "shrink",
+      "minFontSize": 22,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "text",
+      "id": "signoff",
+      "x": 4400,
+      "y": 1210,
+      "w": 920,
+      "h": 80,
+      "content": "with love, from ours to yours",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 600,
+        "fontStyle": "normal",
+        "fontSize": 44,
+        "lineHeight": 1.25,
+        "letterSpacing": 0,
+        "color": "#F6EEDF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none"
+      }
+    },
+    {
+      "fit": "contain",
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "type": "image",
+      "id": "bells",
+      "x": 4805,
+      "y": 260.7142857142857,
+      "w": 400,
+      "h": 229,
+      "asset": "drive:1ijF7BPoO_IRZ3oEHUyRMhl3a6Ty3dfpK"
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-22T09:22:44.161Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

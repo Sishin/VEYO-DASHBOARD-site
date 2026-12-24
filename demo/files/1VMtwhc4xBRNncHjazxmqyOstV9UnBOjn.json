@@ -1,0 +1,136 @@
+{
+  "id": "tpl_untitled_template_96",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "The party story",
+    "tags": [
+      "party",
+      "story",
+      "lifestyle"
+    ],
+    "premium": false,
+    "category": "Lifestyle"
+  },
+  "canvas": {
+    "frameCount": 1,
+    "frameSize": {
+      "w": 1080,
+      "h": 1920
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1y876kpX8BYuAdOzb9ehN-hV9s8-Yuvfw"
+    },
+    {
+      "id": "image_slot_2_copy_2",
+      "type": "image_slot",
+      "slotIndex": 3,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 222,
+      "y": 1130,
+      "w": 627,
+      "h": 401,
+      "rotation": 4.02,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1zizhwXDdYH-GMsCRbm_3Bxz-Zmpuicqa",
+      "sampleTransform": {
+        "scale": 1.63,
+        "offsetX": 0.019153074966332468,
+        "offsetY": 0.1566635558343402,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_2",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 257,
+      "y": 390,
+      "w": 600,
+      "h": 401,
+      "rotation": -4.59,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1xDPmOAZ91xVniPo_OMheCQXtdFUNeg9d",
+      "sampleTransform": {
+        "scale": 1.39,
+        "offsetX": 0.006543967280163467,
+        "offsetY": 0.029374416718939107,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_2_copy",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 228,
+      "y": 751,
+      "w": 615,
+      "h": 401,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1lvxz3KsPvZF5_S215pKyY00UnCTKVXDv",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.2621001165177759,
+        "rotation": 0
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-11T10:21:24.574Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

@@ -1,0 +1,2463 @@
+{
+  "id": "tpl_wavey_year",
+  "schemaVersion": 1,
+  "status": "draft",
+  "meta": {
+    "name": "Wavey year",
+    "tags": [],
+    "premium": false,
+    "category": ""
+  },
+  "canvas": {
+    "frameCount": 13,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "image_slot_2",
+      "type": "image_slot",
+      "slotIndex": 12,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1080,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jan_bg",
+      "sampleAsset": "drive:1pL2zHrhZYgoRqejUsI-GM2VwrpVvXu0W"
+    },
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 0,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 1261,
+      "y": 194,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1KVGRuyaPkhTPyrO5JhizMxLeBcYurybY"
+    },
+    {
+      "id": "image_slot_copy_12",
+      "type": "image_slot",
+      "slotIndex": 13,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 181,
+      "y": 193,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1TCJ-yCjdceu5kTENULRZdRxfYxIjpExJ"
+    },
+    {
+      "id": "polaroid",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 14,
+        "sampleAsset": "drive:1es2R9weKle5F0M9aetj9xiBS2Q6Hlu8g"
+      },
+      "x": 1220,
+      "y": 420,
+      "w": 290,
+      "h": 340,
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jan_p1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 15,
+        "sampleAsset": "drive:1m0lX-o8siawvLuxOzXRkfi-Ru5Yw0nlQ"
+      },
+      "x": 1470,
+      "y": 570,
+      "w": 230,
+      "h": 270,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jan_p2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_2",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 16,
+        "sampleAsset": "drive:1RPi9HdZDjOUKnGDOddsO8zJNRDhPxK7E"
+      },
+      "x": 1730,
+      "y": 440,
+      "w": 300,
+      "h": 355,
+      "rotation": 3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jan_p3",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_3",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 17,
+        "sampleAsset": "drive:120OkiYeLte6ox7fNxgOzIrBc_zm3K5V7"
+      },
+      "x": 1250,
+      "y": 800,
+      "w": 270,
+      "h": 320,
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jan_p4",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_4",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 18,
+        "sampleAsset": "drive:1Xbotze97ONfOeKpzPfJqJncn-IldmTZ9"
+      },
+      "x": 1620,
+      "y": 820,
+      "w": 330,
+      "h": 300,
+      "rotation": 2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jan_p5",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "image_slot_2_copy",
+      "type": "image_slot",
+      "slotIndex": 19,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2160,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "feb_bg",
+      "sampleAsset": "drive:1MQJHVh-rGlVyh30qndN9csNeI3i_rapU"
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2341,
+      "y": 194,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1Bc-JRwnORa4ho4m00c0h2rLsgwl_n2lv"
+    },
+    {
+      "id": "polaroid_copy_5",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 20,
+        "sampleAsset": "drive:17OPaDerPYox0203qtZHtf2-GMovsPVJX"
+      },
+      "x": 2300,
+      "y": 420,
+      "w": 290,
+      "h": 340,
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "feb_p1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_6",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 21,
+        "sampleAsset": "drive:1s0Whr4f6CTXT3UKaapnkadppc8uhJ6jR"
+      },
+      "x": 2550,
+      "y": 570,
+      "w": 230,
+      "h": 270,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "feb_p2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_7",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 22,
+        "sampleAsset": "drive:1fsV8ehA37epzW7HqX3GMlLpgxRcjxkQF"
+      },
+      "x": 2810,
+      "y": 440,
+      "w": 300,
+      "h": 355,
+      "rotation": 3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "feb_p3",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_8",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 23,
+        "sampleAsset": "drive:1w-xnf3_wD0xdYJPJv1XMI7jUXls9kyqz"
+      },
+      "x": 2330,
+      "y": 800,
+      "w": 270,
+      "h": 320,
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "feb_p4",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_9",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 24,
+        "sampleAsset": "drive:1L10RJS2i3NUyl-YuKh8jOFsRZ7saVBgM"
+      },
+      "x": 2700,
+      "y": 820,
+      "w": 330,
+      "h": 300,
+      "rotation": 2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "feb_p5",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "image_slot_2_copy_2",
+      "type": "image_slot",
+      "slotIndex": 25,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3240,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "mar_bg",
+      "sampleAsset": "drive:1rFW9GUAbgQy-bBUG6yByldTredka5Giq"
+    },
+    {
+      "id": "image_slot_copy_2",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3421,
+      "y": 194,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1I7je8Bd7djJfNheKufTHh7U7fLK9P7Uj"
+    },
+    {
+      "id": "polaroid_copy_10",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 26,
+        "sampleAsset": "drive:1GiGl53E7eysy2qgwj5psqez84eE4DBk2"
+      },
+      "x": 3380,
+      "y": 420,
+      "w": 290,
+      "h": 340,
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "mar_p1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_11",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 27,
+        "sampleAsset": "drive:1IiWVbt2dLTLxWy_nWy36Kwp2FwHo3ADs"
+      },
+      "x": 3630,
+      "y": 570,
+      "w": 230,
+      "h": 270,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "mar_p2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_12",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 28,
+        "sampleAsset": "drive:1lXBH10nka2Px4iePtClfufj8E7ALl_lA"
+      },
+      "x": 3890,
+      "y": 440,
+      "w": 300,
+      "h": 355,
+      "rotation": 3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "mar_p3",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_13",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 29,
+        "sampleAsset": "drive:161MF1D-zciL91xPw-NV4dvuNdpNaE-xm"
+      },
+      "x": 3410,
+      "y": 800,
+      "w": 270,
+      "h": 320,
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "mar_p4",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_14",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 30,
+        "sampleAsset": "drive:1EePDnX-eQD0I_R_W9Ce1brFALKPdXtDO"
+      },
+      "x": 3780,
+      "y": 820,
+      "w": 330,
+      "h": 300,
+      "rotation": 2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "mar_p5",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "image_slot_2_copy_3",
+      "type": "image_slot",
+      "slotIndex": 31,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 4320,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "apr_bg",
+      "sampleAsset": "drive:1xzY0kJgIkdDl11vdsnmFdnimKvNuSRBJ"
+    },
+    {
+      "id": "image_slot_copy_3",
+      "type": "image_slot",
+      "slotIndex": 3,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 4501,
+      "y": 194,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1WOMNifdN5ktH_5r5RBTaS6KmSb6AEf9G"
+    },
+    {
+      "id": "polaroid_copy_15",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 32,
+        "sampleAsset": "drive:1Je3kIt7OCdKG3Ev_TkeALRePtGkDz3IT"
+      },
+      "x": 4460,
+      "y": 420,
+      "w": 290,
+      "h": 340,
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "apr_p1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_16",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 33,
+        "sampleAsset": "drive:1r4GKzhDHIQWiFj-i8Oj4kECKVABkB3Fz"
+      },
+      "x": 4710,
+      "y": 570,
+      "w": 230,
+      "h": 270,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "apr_p2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_17",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 34,
+        "sampleAsset": "drive:1IX6G0nEck1BUlhlDkA6Yw6GUoCuObeLD"
+      },
+      "x": 4970,
+      "y": 440,
+      "w": 300,
+      "h": 355,
+      "rotation": 3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "apr_p3",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_18",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 35,
+        "sampleAsset": "drive:13b40LOQHbe5rIe8eM3_mhaRwkhKFk-UX"
+      },
+      "x": 4490,
+      "y": 800,
+      "w": 270,
+      "h": 320,
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "apr_p4",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_19",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 36,
+        "sampleAsset": "drive:1iT46cRoZ76wnR9c7OeAPc_J6zTmRsxUm"
+      },
+      "x": 4860,
+      "y": 820,
+      "w": 330,
+      "h": 300,
+      "rotation": 2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "apr_p5",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "image_slot_2_copy_4",
+      "type": "image_slot",
+      "slotIndex": 37,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 5400,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "may_bg",
+      "sampleAsset": "drive:1_py2Ntn9XCn-r9kjHrw3Jc55XgWL4Nz8"
+    },
+    {
+      "id": "image_slot_copy_4",
+      "type": "image_slot",
+      "slotIndex": 4,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 5581,
+      "y": 194,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1Inh_5-rq9JEsC9ec1YaPvvwonFLYyGxt"
+    },
+    {
+      "id": "polaroid_copy_20",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 38,
+        "sampleAsset": "drive:1ae_wfLOECRk2RiVOjte_QYPhcKiZWLj4"
+      },
+      "x": 5540,
+      "y": 420,
+      "w": 290,
+      "h": 340,
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "may_p1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_21",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 39,
+        "sampleAsset": "drive:1XFLd-KPjZaySLNTUEzB-dqpeEcEmw_vF"
+      },
+      "x": 5790,
+      "y": 570,
+      "w": 230,
+      "h": 270,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "may_p2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_22",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 40,
+        "sampleAsset": "drive:1ARF_0V385j866BhhurE66DvW5n5TLQAC"
+      },
+      "x": 6050,
+      "y": 440,
+      "w": 300,
+      "h": 355,
+      "rotation": 3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "may_p3",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_23",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 41,
+        "sampleAsset": "drive:1KU0S_VPbcFVKoAkCDYQ7DGqMl8nXRhXB"
+      },
+      "x": 5570,
+      "y": 800,
+      "w": 270,
+      "h": 320,
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "may_p4",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_24",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 42,
+        "sampleAsset": "drive:1GUnyR99wuQ7HBHOkXCVmlX0uGfrsaQ9o"
+      },
+      "x": 5940,
+      "y": 820,
+      "w": 330,
+      "h": 300,
+      "rotation": 2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "may_p5",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "image_slot_2_copy_5",
+      "type": "image_slot",
+      "slotIndex": 43,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 6480,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jun_bg",
+      "sampleAsset": "drive:1wJ68G7XF_CvFX0ZjRT9O6Etu6xRDM1Ne"
+    },
+    {
+      "id": "image_slot_copy_5",
+      "type": "image_slot",
+      "slotIndex": 5,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 6661,
+      "y": 194,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1qOhtXnFLNMfjtenu04enOESp6MA6qlFh"
+    },
+    {
+      "id": "polaroid_copy_25",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 44,
+        "sampleAsset": "drive:1uFDmAUfDkJ1iaGf_WtQWyhFxQCYV-Ca0"
+      },
+      "x": 6620,
+      "y": 420,
+      "w": 290,
+      "h": 340,
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jun_p1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_26",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 45,
+        "sampleAsset": "drive:10vQHg7255FjOzuN_8CtY9yYphOU8pZIQ"
+      },
+      "x": 6870,
+      "y": 570,
+      "w": 230,
+      "h": 270,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jun_p2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_27",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 46,
+        "sampleAsset": "drive:19BVQvTibgDVoelrL6ZameSPRQhpY9sqw"
+      },
+      "x": 7130,
+      "y": 440,
+      "w": 300,
+      "h": 355,
+      "rotation": 3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jun_p3",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_28",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 47,
+        "sampleAsset": "drive:1s9zyF5lOHpDKwKj3_q6ZHjdJv91VXItS"
+      },
+      "x": 6650,
+      "y": 800,
+      "w": 270,
+      "h": 320,
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jun_p4",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_29",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 48,
+        "sampleAsset": "drive:1_V7LlM7BIaScSo__IV2dhA6TxSxSt1uo"
+      },
+      "x": 7020,
+      "y": 820,
+      "w": 330,
+      "h": 300,
+      "rotation": 2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jun_p5",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "image_slot_2_copy_6",
+      "type": "image_slot",
+      "slotIndex": 49,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 7560,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jul_bg",
+      "sampleAsset": "drive:1ijuqawgHuPfC_fnYF3DN764b2f4cvvHp"
+    },
+    {
+      "id": "image_slot_copy_6",
+      "type": "image_slot",
+      "slotIndex": 6,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 7741,
+      "y": 194,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:18I0T031jomrgp505Dn51-n-BmqMUy9Mh"
+    },
+    {
+      "id": "polaroid_copy_30",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 50,
+        "sampleAsset": "drive:1HYbN4gHvWiJCQFbLF9Ngk2dnIrfZ8oZf"
+      },
+      "x": 7700,
+      "y": 420,
+      "w": 290,
+      "h": 340,
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jul_p1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_31",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 51,
+        "sampleAsset": "drive:1oTMUYgeoOIXXe2uHA0WP79BPiOU0dobW"
+      },
+      "x": 7950,
+      "y": 570,
+      "w": 230,
+      "h": 270,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jul_p2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_32",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 52,
+        "sampleAsset": "drive:1W5_mmB6okzK8GmynOhKBCAVSzVX2NFHN"
+      },
+      "x": 8210,
+      "y": 440,
+      "w": 300,
+      "h": 355,
+      "rotation": 3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jul_p3",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_33",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 53,
+        "sampleAsset": "drive:1n-j2GEvs_DlovL-9-ZJrCHDfK6Ax7CS0"
+      },
+      "x": 7730,
+      "y": 800,
+      "w": 270,
+      "h": 320,
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jul_p4",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_34",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 54,
+        "sampleAsset": "drive:1vNv1hcU_GK89sJzR6_8Q44fZP8Sqj_VV"
+      },
+      "x": 8100,
+      "y": 820,
+      "w": 330,
+      "h": 300,
+      "rotation": 2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "jul_p5",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "image_slot_2_copy_7",
+      "type": "image_slot",
+      "slotIndex": 55,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 8640,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "aug_bg",
+      "sampleAsset": "drive:142eAGhaw_tUjyPi2nRbnStUIaobSHfe2"
+    },
+    {
+      "id": "image_slot_copy_7",
+      "type": "image_slot",
+      "slotIndex": 7,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 8821,
+      "y": 194,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1myc9NY1Ejxh_Y9bgFY89wHQrJZV6pS5k"
+    },
+    {
+      "id": "polaroid_copy_35",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 56,
+        "sampleAsset": "drive:1kfwwbs2e70xBVYGICf5BZR0mrWMob2uT"
+      },
+      "x": 8780,
+      "y": 420,
+      "w": 290,
+      "h": 340,
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "aug_p1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_36",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 57,
+        "sampleAsset": "drive:16CX9aZwTVzS2uPaLzuFH03VENvaCuJBJ"
+      },
+      "x": 9030,
+      "y": 570,
+      "w": 230,
+      "h": 270,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "aug_p2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_37",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 58,
+        "sampleAsset": "drive:1_P70UrF6KkYOfpD-dr7NF6xmobyslHOs"
+      },
+      "x": 9290,
+      "y": 440,
+      "w": 300,
+      "h": 355,
+      "rotation": 3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "aug_p3",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_38",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 59,
+        "sampleAsset": "drive:13ffeSRinYCzFU9-VayvEeNGwncxEgSel"
+      },
+      "x": 8810,
+      "y": 800,
+      "w": 270,
+      "h": 320,
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "aug_p4",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_39",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 60,
+        "sampleAsset": "drive:1ljbanYM220wCNaX2RrC7Wnwsm6E0fMYN"
+      },
+      "x": 9180,
+      "y": 820,
+      "w": 330,
+      "h": 300,
+      "rotation": 2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "aug_p5",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "image_slot_2_copy_8",
+      "type": "image_slot",
+      "slotIndex": 61,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 9720,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "sep_bg",
+      "sampleAsset": "drive:1s023HKlijEFWKPOfF8vXGuB87LoSM7I_"
+    },
+    {
+      "id": "image_slot_copy_8",
+      "type": "image_slot",
+      "slotIndex": 8,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 9901,
+      "y": 193,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:13qzaEaCmXtr4CzYg-pP5AHJ17HewPBPz"
+    },
+    {
+      "id": "polaroid_copy_40",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 62,
+        "sampleAsset": "drive:1nyLDZNlyrO3FinDZasHwP-9ikw6usJb3"
+      },
+      "x": 9860,
+      "y": 420,
+      "w": 290,
+      "h": 340,
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "sep_p1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_41",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 63,
+        "sampleAsset": "drive:1hdE3w4HdENSBr6dUeTipg1Q8oGY6_CRy"
+      },
+      "x": 10110,
+      "y": 570,
+      "w": 230,
+      "h": 270,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "sep_p2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_42",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 64,
+        "sampleAsset": "drive:1WjgbcGNoirOzMQqfomwkSs4CSvORsSIv"
+      },
+      "x": 10370,
+      "y": 440,
+      "w": 300,
+      "h": 355,
+      "rotation": 3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "sep_p3",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_43",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 65,
+        "sampleAsset": "drive:1VpygoeW9qQ0C2AntiBc9aMyxhsQ7FMZU"
+      },
+      "x": 9890,
+      "y": 800,
+      "w": 270,
+      "h": 320,
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "sep_p4",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_44",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 66,
+        "sampleAsset": "drive:1b9JbMCMsbrtdN1rqcZFEZGFAWgZAP5XE"
+      },
+      "x": 10260,
+      "y": 820,
+      "w": 330,
+      "h": 300,
+      "rotation": 2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "sep_p5",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "image_slot_2_copy_9",
+      "type": "image_slot",
+      "slotIndex": 67,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 10800,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "oct_bg",
+      "sampleAsset": "drive:1dvMOB0SBvJ1ZELveW_w3H09QB7oBECHx"
+    },
+    {
+      "id": "image_slot_copy_9",
+      "type": "image_slot",
+      "slotIndex": 9,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 10981,
+      "y": 193,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1JJ6GPoWarkE4088OVPNAxqsyJ516Fz2o"
+    },
+    {
+      "id": "polaroid_copy_45",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 68,
+        "sampleAsset": "drive:1nBPm1UKlX-pzKdLUi0hD71moFBrmLgKD"
+      },
+      "x": 10940,
+      "y": 420,
+      "w": 290,
+      "h": 340,
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "oct_p1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_46",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 69,
+        "sampleAsset": "drive:1B1MJppf-G_QL7AGLs96jwgeNuwTqtVIt"
+      },
+      "x": 11190,
+      "y": 570,
+      "w": 230,
+      "h": 270,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "oct_p2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_47",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 70,
+        "sampleAsset": "drive:1-PTGQ7WlOJFAnR8xUA4enB9KNZyF-Z4j"
+      },
+      "x": 11450,
+      "y": 440,
+      "w": 300,
+      "h": 355,
+      "rotation": 3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "oct_p3",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_48",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 71,
+        "sampleAsset": "drive:1ChI9L0CydVv5fyDbLULWh2yLYFsqfjp2"
+      },
+      "x": 10970,
+      "y": 800,
+      "w": 270,
+      "h": 320,
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "oct_p4",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_49",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 72,
+        "sampleAsset": "drive:1BeU8uueXy6tg3QQMRMPj6NVNejS2OCH0"
+      },
+      "x": 11340,
+      "y": 820,
+      "w": 330,
+      "h": 300,
+      "rotation": 2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "oct_p5",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "image_slot_2_copy_10",
+      "type": "image_slot",
+      "slotIndex": 73,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 11880,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "nov_bg",
+      "sampleAsset": "drive:1P40oFDUauedRvWrsEVMeOTVJ9q9Ex59m"
+    },
+    {
+      "id": "image_slot_copy_10",
+      "type": "image_slot",
+      "slotIndex": 10,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 12061,
+      "y": 194,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1hymKlEqhOErai_DqvduWK4v2H71y5lZz"
+    },
+    {
+      "id": "polaroid_copy_50",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 74,
+        "sampleAsset": "drive:1c1FgPzmenTeQfIaxtFQ96JSnidQZvkpC"
+      },
+      "x": 12020,
+      "y": 420,
+      "w": 290,
+      "h": 340,
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "nov_p1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_51",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 75,
+        "sampleAsset": "drive:10Newb2_UG8D_O7bRqImoN1LZiqiQPrnd"
+      },
+      "x": 12270,
+      "y": 570,
+      "w": 230,
+      "h": 270,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "nov_p2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_52",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 76,
+        "sampleAsset": "drive:1Vv0gOHUdd28RI1ScyBN40KzEtJKXrL4O"
+      },
+      "x": 12530,
+      "y": 440,
+      "w": 300,
+      "h": 355,
+      "rotation": 3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "nov_p3",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_53",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 77,
+        "sampleAsset": "drive:18PrxHgkzQvh_Bn7kKGFTMpL4R47gvCJu"
+      },
+      "x": 12050,
+      "y": 800,
+      "w": 270,
+      "h": 320,
+      "rotation": -3,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "nov_p4",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_54",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 78,
+        "sampleAsset": "drive:1B_c6R9C_0IhcGsa1mpR2HEmn0WjJVfxR"
+      },
+      "x": 12420,
+      "y": 820,
+      "w": 330,
+      "h": 300,
+      "rotation": 2,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "nov_p5",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "image_slot_2_copy_11",
+      "type": "image_slot",
+      "slotIndex": 79,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 12960,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "dec_bg",
+      "sampleAsset": "drive:1khqEU_HGsCeCuh2Y4iu6OaFAdRmKoACT"
+    },
+    {
+      "id": "image_slot_copy_11",
+      "type": "image_slot",
+      "slotIndex": 11,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 13141,
+      "y": 194,
+      "w": 719,
+      "h": 963,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:157ImpVoZdhB9h8KRR_VUb0ykj9deeZzv"
+    },
+    {
+      "id": "polaroid_copy_55",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 80,
+        "sampleAsset": "drive:1nSHxhhhsmbJ375g9L6lZh8wcsN50-0AU"
+      },
+      "x": 13100,
+      "y": 420,
+      "w": 290,
+      "h": 340,
+      "rotation": -4,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "dec_p1",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    },
+    {
+      "id": "polaroid_copy_56",
+      "type": "polaroid",
+      "componentVersion": 1,
+      "props": {
+        "caption": "",
+        "sampleCaption": "",
+        "captionPlaceholder": "Add caption",
+        "frameColor": "#FBF8F2",
+        "showTape": true,
+        "tapeAsset": "drive:1-_EcWrXWP_qRF1RS3iew6YdWyn2DTtxS",
+        "captionFont": "Caveat",
+        "slotIndex": 81,
+        "sampleAsset": "drive:1nSHxhhhsmbJ375g9L6lZh8wcsN50-0AU"
+      },
+      "x": 13350,
+      "y": 570,
+      "w": 230,
+      "h": 270,
+      "rotation": 5,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "name": "dec_p2",
+      "shadow": {
+        "color": "rgba(0,0,0,0.25)",
+        "blur": 18,
+        "x": 0,
+        "y": 6
+      }
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-21T03:52:14.507Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}

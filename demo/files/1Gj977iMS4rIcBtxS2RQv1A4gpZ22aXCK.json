@@ -1,0 +1,1180 @@
+{
+  "id": "tpl_forever_after",
+  "schemaVersion": 1,
+  "status": "ready",
+  "meta": {
+    "name": "Aadhya & Arjun",
+    "tags": [
+      "wedding",
+      "post",
+      "portrait"
+    ],
+    "premium": false,
+    "category": "Wedding"
+  },
+  "canvas": {
+    "frameCount": 6,
+    "frameSize": {
+      "w": 1080,
+      "h": 1350
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    }
+  },
+  "placeholderStyle": {
+    "fill": "#9E9E9E",
+    "icon": "plus_circle",
+    "iconColor": "#FFFFFF",
+    "iconSize": 96,
+    "iconStrokeWidth": 4
+  },
+  "layers": [
+    {
+      "id": "shape",
+      "type": "shape",
+      "shape": "rect",
+      "fill": "#5B0B0B",
+      "strokeWidth": 0,
+      "cornerRadius": 0,
+      "x": 0,
+      "y": 0,
+      "w": 6480,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "content": "Aadhya",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 100,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 96,
+      "y": 313,
+      "w": 443,
+      "h": 129,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy",
+      "type": "text",
+      "content": "&",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "FingerPaint",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 100,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 99,
+      "y": 435,
+      "w": 443,
+      "h": 100,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_2",
+      "type": "text",
+      "content": "Arjun",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 100,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 99,
+      "y": 510,
+      "w": 443,
+      "h": 129,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_3",
+      "type": "text",
+      "content": "Somewhere, we became everything.",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "SairaExtraCondensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0,
+        "fontSize": 35
+      },
+      "x": 134,
+      "y": 945,
+      "w": 368,
+      "h": 200,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "opacity": 0.8
+    },
+    {
+      "id": "image_slot_2_copy_2",
+      "type": "image_slot",
+      "slotIndex": 1,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 676,
+      "y": 484,
+      "w": 302,
+      "h": 339,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:16WbruNgIhYbK2c7oKSrC56RWKw52fB0V",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0.12146190430822856,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_2_copy_3",
+      "type": "image_slot",
+      "slotIndex": 2,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 676,
+      "y": 849,
+      "w": 302,
+      "h": 339,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1B610nafBXrayuB-Y5uAtWuOqBwGUplS5",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0.1863723892867149,
+        "offsetY": 0,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "group",
+      "type": "group",
+      "name": "Group",
+      "x": 650,
+      "y": 93,
+      "w": 354,
+      "h": 1165,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "image_slot_2_copy",
+          "type": "image_slot",
+          "slotIndex": 0,
+          "allowUserTransform": true,
+          "allowVideo": false,
+          "x": 26,
+          "y": 26.000000000000014,
+          "w": 302,
+          "h": 339,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1MWA1rYuQ2CiLqRn3f-r5J1cFRXbRsjsv",
+          "sampleTransform": {
+            "scale": 1,
+            "offsetX": 0,
+            "offsetY": 0.16479163917056075,
+            "rotation": 0
+          }
+        },
+        {
+          "id": "shape_2_copy",
+          "type": "shape",
+          "shape": "rect",
+          "fill": "#EEEDEB",
+          "strokeWidth": 0,
+          "cornerRadius": 0,
+          "x": 0,
+          "y": 1.4210854715202004e-14,
+          "w": 26,
+          "h": 1121,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "shape_2_copy_2",
+          "type": "shape",
+          "shape": "rect",
+          "fill": "#EEEDEB",
+          "strokeWidth": 0,
+          "cornerRadius": 0,
+          "x": 164,
+          "y": 201,
+          "w": 26,
+          "h": 354,
+          "rotation": -90,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "shape_2_copy_3",
+          "type": "shape",
+          "shape": "rect",
+          "fill": "#EEEDEB",
+          "strokeWidth": 0,
+          "cornerRadius": 0,
+          "x": 328,
+          "y": 1.4210854715202004e-14,
+          "w": 26,
+          "h": 1121,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "shape_2_copy_4",
+          "type": "shape",
+          "shape": "rect",
+          "fill": "#EEEDEB",
+          "strokeWidth": 0,
+          "cornerRadius": 0,
+          "x": 164,
+          "y": -164,
+          "w": 26,
+          "h": 354,
+          "rotation": -90,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "shape_2_copy_5",
+          "type": "shape",
+          "shape": "rect",
+          "fill": "#EEEDEB",
+          "strokeWidth": 0,
+          "cornerRadius": 0,
+          "x": 142,
+          "y": 953,
+          "w": 70,
+          "h": 354,
+          "rotation": -90,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        },
+        {
+          "id": "shape_2_copy_6",
+          "type": "shape",
+          "shape": "rect",
+          "fill": "#EEEDEB",
+          "strokeWidth": 0,
+          "cornerRadius": 0,
+          "x": 164,
+          "y": 566,
+          "w": 26,
+          "h": 354,
+          "rotation": -90,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_5",
+      "type": "text",
+      "content": "Aadhya $ Arjun",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1080,
+      "y": 80,
+      "w": 1080,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_7",
+      "type": "text",
+      "content": "2026, December",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "right",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1637,
+      "y": 1228,
+      "w": 443,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_8",
+      "type": "text",
+      "content": "Wedding",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 1170,
+      "y": 1228,
+      "w": 443,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_6",
+      "type": "text",
+      "content": "Aadhya $ Arjun",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3240,
+      "y": 80,
+      "w": 1080,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_9",
+      "type": "text",
+      "content": "Wedding",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3325,
+      "y": 1228,
+      "w": 443,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_10",
+      "type": "text",
+      "content": "2026, December",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "right",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 3792,
+      "y": 1228,
+      "w": 443,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot",
+      "type": "image_slot",
+      "slotIndex": 6,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3360,
+      "y": 226,
+      "w": 840,
+      "h": 429,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#EEEDEB",
+      "strokeWidth": 20,
+      "sampleAsset": "drive:1rOpVnr1N2gKlvSgPqnE0J_DZbd5P1q9_",
+      "sampleTransform": {
+        "scale": 1.19,
+        "offsetX": -0.030690794607331946,
+        "offsetY": 0.13735740243840922,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy",
+      "type": "image_slot",
+      "slotIndex": 7,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 3360,
+      "y": 697,
+      "w": 840,
+      "h": 429,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#EEEDEB",
+      "strokeWidth": 20,
+      "sampleAsset": "drive:1jQwbZeH74sspoFoEFL0wqsvDlHoVrW39",
+      "sampleTransform": {
+        "scale": 1.18,
+        "offsetX": 0.030690794607331946,
+        "offsetY": 0.14594224009080986,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_2",
+      "type": "image_slot",
+      "slotIndex": 5,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 2160,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1clYC8-ueXxjzv_pSuheJTB1Q2OZQp41Y",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0.3642375823270396,
+        "offsetY": 0,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "text_copy_11",
+      "type": "text",
+      "content": "Wedding",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2245,
+      "y": 1228,
+      "w": 443,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_12",
+      "type": "text",
+      "content": "2026, December",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "right",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2712,
+      "y": 1228,
+      "w": 443,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_13",
+      "type": "text",
+      "content": "Aadhya $ Arjun",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 2160,
+      "y": 80,
+      "w": 1080,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_14",
+      "type": "text",
+      "content": "Aadhya $ Arjun",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 5400,
+      "y": 80,
+      "w": 1080,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_15",
+      "type": "text",
+      "content": "Wedding",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 5485,
+      "y": 1228,
+      "w": 443,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_16",
+      "type": "text",
+      "content": "2026, December",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "right",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 5952,
+      "y": 1228,
+      "w": 443,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "image_slot_copy_6",
+      "type": "image_slot",
+      "slotIndex": 9,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 5532,
+      "y": 226,
+      "w": 520,
+      "h": 898,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#EEEDEB",
+      "strokeWidth": 20,
+      "sampleAsset": "drive:10a3edgXGlinBsyofCq1EsFnnN5CL1p6B",
+      "sampleTransform": {
+        "scale": 1,
+        "offsetX": 0.012734041077959984,
+        "offsetY": 0,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_copy_8",
+      "type": "image_slot",
+      "slotIndex": 10,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 6092,
+      "y": 226,
+      "w": 280,
+      "h": 898,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "stroke": "#EEEDEB",
+      "strokeWidth": 20,
+      "sampleAsset": "drive:16hWDd6OqRHMdR1bC7Jzx6RueNvyBsktY",
+      "sampleTransform": {
+        "scale": 1.11,
+        "offsetX": -0.4125718145312151,
+        "offsetY": -0.05500000000000005,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "image_slot_2_copy_4",
+      "type": "image_slot",
+      "slotIndex": 8,
+      "allowUserTransform": true,
+      "allowVideo": false,
+      "x": 4320,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "sampleAsset": "drive:1hbXEyG16HHynkC3AzHPV55KCQElrniwW",
+      "sampleTransform": {
+        "scale": 1.83,
+        "offsetX": 0.0030656024817315285,
+        "offsetY": -0.3521612000502204,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "text_copy_17",
+      "type": "text",
+      "content": "2026, December",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "right",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 4872,
+      "y": 1228,
+      "w": 443,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_18",
+      "type": "text",
+      "content": "Wedding",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "left",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 4405,
+      "y": 1228,
+      "w": 443,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_19",
+      "type": "text",
+      "content": "Aadhya $ Arjun",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "NotoSerif Condensed",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 25,
+        "lineHeight": 1.2,
+        "letterSpacing": 0,
+        "color": "#EEEDEB",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0
+      },
+      "x": 4320,
+      "y": 80,
+      "w": 1080,
+      "h": 42,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_thin_portrait_white",
+      "type": "group",
+      "name": "Frame · Frame_stamp_thin_portrait_white.webp",
+      "x": 1172,
+      "y": 406,
+      "w": 437,
+      "h": 583,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_slot0",
+          "type": "image_slot",
+          "slotIndex": 3,
+          "x": 51.51837666369096,
+          "y": 60.77558497044793,
+          "w": 334.4669609963061,
+          "h": 461.2504660671081,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1zZ5qEQNuzaqIjv2fnnBBxkBnj4p6b4Yh",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.1540312876052948,
+            "y": -0.13176265270506107,
+            "w": 1.3068592057761732,
+            "h": 1.2635253054101223
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1kcljyORIwrVq5FiqhgpBMjrLcHg9lLiB",
+          "sampleTransform": {
+            "scale": 1.26,
+            "offsetX": 0.1299999999999999,
+            "offsetY": -0.03895834296381319,
+            "rotation": 0
+          }
+        },
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_png",
+          "type": "image",
+          "name": "Frame_stamp_thin_portrait_white.webp",
+          "asset": "drive:1zZ5qEQNuzaqIjv2fnnBBxkBnj4p6b4Yh",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 437.10122700600294,
+          "h": 582.801636008004,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "frame_frame_stamp_thin_portrait_white_copy",
+      "type": "group",
+      "name": "Frame · Frame_stamp_thin_portrait_white.webp",
+      "x": 1631,
+      "y": 406,
+      "w": 437,
+      "h": 583,
+      "rotation": 0,
+      "children": [
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_slot0_copy",
+          "type": "image_slot",
+          "slotIndex": 4,
+          "x": 51.51837666369096,
+          "y": 60.77558497044793,
+          "w": 334.4669609963061,
+          "h": 461.2504660671081,
+          "rotation": 0,
+          "fit": "cover",
+          "allowUserTransform": true,
+          "maskAsset": "drive:1zZ5qEQNuzaqIjv2fnnBBxkBnj4p6b4Yh",
+          "maskMode": "silhouette",
+          "maskBox": {
+            "x": -0.1540312876052948,
+            "y": -0.13176265270506107,
+            "w": 1.3068592057761732,
+            "h": 1.2635253054101223
+          },
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          },
+          "sampleAsset": "drive:1v1CujXad1RyJry789xWB0fvi5mRdTNyU"
+        },
+        {
+          "id": "frame_frame_stamp_thin_portrait_white_png_copy",
+          "type": "image",
+          "name": "Frame_stamp_thin_portrait_white.webp",
+          "asset": "drive:1zZ5qEQNuzaqIjv2fnnBBxkBnj4p6b4Yh",
+          "fit": "fill",
+          "x": 0,
+          "y": 0,
+          "w": 437.10122700600294,
+          "h": 582.801636008004,
+          "rotation": 0,
+          "userLocked": {
+            "move": true,
+            "resize": true,
+            "rotate": true,
+            "delete": true
+          }
+        }
+      ],
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      }
+    },
+    {
+      "id": "text_copy_4",
+      "type": "text",
+      "content": "And just like that, it was magic.",
+      "editable": true,
+      "autoFit": "none",
+      "style": {
+        "fontFamily": "Allison",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "lineHeight": 0.85,
+        "letterSpacing": 0,
+        "color": "#FFFFFF",
+        "align": "center",
+        "verticalAlign": "middle",
+        "textTransform": "none",
+        "arc": 0,
+        "fontSize": 60
+      },
+      "x": 1709,
+      "y": 498,
+      "w": 281,
+      "h": 400,
+      "rotation": 0,
+      "userLocked": {
+        "move": true,
+        "resize": true,
+        "rotate": true,
+        "delete": true
+      },
+      "opacity": 0.8
+    }
+  ],
+  "animation": {
+    "durationMs": 0,
+    "tracks": []
+  },
+  "publishVersion": 0,
+  "updatedAt": "2026-12-08T16:29:09.106Z",
+  "updatedBy": "shreyas2888@gmail.com"
+}
